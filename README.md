@@ -13,8 +13,8 @@ Cada projeto é **um arquivo `.engcusto`** (SQLite). Para comparar dois projetos
 
 ## Download
 
-**Versão 1.2.0** — [instalador para Windows](https://github.com/EngenhariaDPG/eng-custos/releases/tag/v1.2.0)
-(`Eng Custos 1.2.0 instalador Windows.exe`, ~3 MB, instala só para o usuário, sem precisar de administrador).
+**Versão 1.3.0** — [instalador para Windows](https://github.com/EngenhariaDPG/eng-custos/releases/tag/v1.3.0)
+(`Eng Custos 1.3.0 instalador Windows.exe`, ~3 MB, instala só para o usuário, sem precisar de administrador).
 
 > O instalador ainda não é assinado digitalmente: o Windows mostra "O Windows protegeu o computador".
 > Clique em **Mais informações → Executar assim mesmo**. Requer o WebView2 (já vem no Windows 10/11 atualizado).
@@ -27,7 +27,8 @@ Histórico de versões: [CHANGELOG.md](CHANGELOG.md).
 |---|---|
 | ![Painel](docs/telas/painel.png) **Painel** | ![EAP e cronograma](docs/telas/eap.png) **EAP e cronograma** |
 | ![Gantt](docs/telas/gantt.png) **Gantt interativo** | ![Diagrama de rede](docs/telas/rede.png) **Diagrama de rede** |
-| ![Uso de recursos](docs/telas/uso-de-recursos.png) **Uso de recursos** | ![Calendário](docs/telas/calendario.png) **Calendário** |
+| ![Uso de recursos](docs/telas/uso-de-recursos.png) **Uso de recursos** | ![Gantt nivelado](docs/telas/gantt-nivelado.png) **Gantt depois de nivelar recursos** |
+| ![Calendário](docs/telas/calendario.png) **Calendário** | |
 | ![Serviços](docs/telas/servicos.png) **Serviços e composições** | ![Tarefas](docs/telas/tarefas.png) **Tarefas** |
 | ![Ferramentas](docs/telas/ferramentas.png) **Ferramentas** | ![Planejado x realizado](docs/telas/planejado-x-realizado.png) **Planejado x realizado** |
 | ![Relatórios](docs/telas/relatorios.png) **Relatórios** | |
@@ -56,7 +57,7 @@ ETAPA (E01) > SUB-ETAPA (E01.01) > SERVIÇO (S0101) > INSUMOS
 | Resumo e preço | Custo direto, indiretos, contingência, custo em lote, preço sugerido e lucro |
 | Premissas | Datas, encargos, energia, indiretos, impostos, margem, lote e parâmetros do projeto |
 | **Cronograma** | |
-| Gantt | Tabela + gráfico (zoom dia/semana/mês). Arrastar a barra muda o início; arrastar a ponta muda a duração. Setas de vínculo, caminho crítico, folga, linha de base, marcos, data-limite, hoje. Ctrl+clique e “Vincular” liga tarefas em sequência |
+| Gantt | Tabela + gráfico (zoom dia/semana/mês). Nivelar/limpar nivelamento; tarefas manuais em verde-azulado. Arrastar a barra muda o início; arrastar a ponta muda a duração. Setas de vínculo, caminho crítico, folga, linha de base, marcos, data-limite, hoje. Ctrl+clique e “Vincular” liga tarefas em sequência |
 | Diagrama de rede | Caixas PERT com início/término mais cedo e mais tarde, duração e folga; caminho crítico em vermelho |
 | Uso de recursos | HH de cada função por semana × capacidade das pessoas cadastradas; superalocação em vermelho |
 | Calendário | Dias da semana trabalhados (ex.: incluir sábado), feriados/recessos e dias extras trabalhados; clique no mês para alternar |
@@ -96,6 +97,12 @@ excluir várias linhas (Ctrl+clique), abrir `.engcusto` com duplo clique, lista 
 - **Data-limite:** não muda o cálculo, mas avisa quando o término passa dela.
 - **Marco:** duração 0 (losango no Gantt).
 - **Caminho crítico e folgas** pelo método CPM (ida e volta), com folga total e livre por tarefa.
+- **Agendamento manual:** marque "Manual" e informe o "Início manual"; a tarefa ignora vínculos e restrições (avisa se
+  começar antes do que as predecessoras permitem).
+- **Datas reais:** o início/término real dos serviços (tela Tarefas) mandam no cronograma; o restante de uma tarefa em
+  andamento é reprogramado a partir de hoje; tarefa concluída sai do caminho crítico.
+- **Nivelar recursos:** atrasa tarefas até a mão de obra caber nas pessoas cadastradas de cada função (heurística serial
+  por início mais cedo e menor folga, dia a dia). O atraso fica na coluna "Atraso nivel." e "Limpar nivelamento" desfaz.
 - **MS Project (XML):** *Exportar XML…* gera o arquivo MSPDI com tarefas, vínculos, restrições, data-limite,
   calendário, linha de base, recursos (funções com custo-hora) e atribuições (HH). *Novo > Importar do MS Project*
   cria um projeto a partir de um XML do MS Project, Eng Project ou ProjectLibre (nível 1 = etapa, demais = sub-etapas,
@@ -147,6 +154,7 @@ crates/custos-core/          núcleo sem interface (pode ser usado por outros ap
   src/datas.rs               calendário: dias da semana, feriados, dias extras, linha do tempo em dias úteis
   src/cronograma.rs          vínculos (TI/II/TT/IT), restrições, CPM, folgas e caminho crítico
   src/mspdi.rs               exportar/importar XML do MS Project
+  src/nivelamento.rs         nivelamento de recursos (atraso por tarefa até caber na capacidade)
   src/calc.rs                motor de cálculo: projeto -> resultado (custos, cronograma, equipe, compras, semanas)
   src/arquivo.rs             arquivo .engcusto (SQLite, tabelas geradas a partir das structs)
   src/edicao.rs              incluir/alterar/excluir/mover/duplicar com renomeação em cascata
@@ -177,7 +185,7 @@ src/                         interface Svelte 5
 Banco SQLite com as tabelas `meta`, `config`, `parametros`, `feriados`, `eap`, `servicos`, `composicoes`,
 `materiais`, `consumiveis`, `mao_obra`, `equipamentos`, `terceiros`, `ferramentas`, `qualificacoes`, `epis`,
 `pessoas`, `pessoa_qualificacoes`, `requisitos`, `pre_requisitos`, `apontamentos` e `linha_base`.
-Arquivos das versões 1.0 e 1.1 abrem normalmente na 1.2 (as tabelas novas começam vazias; as antigas colunas
+Arquivos das versões 1.0, 1.1 e 1.2 abrem normalmente na 1.3 (as tabelas novas começam vazias; as antigas colunas
 Pred. 1–3 e defasagem são convertidas para o texto de predecessoras). Pode ser lido por qualquer ferramenta
 de SQLite (DB Browser, Python, Power BI via ODBC). A gravação é transacional: ou grava tudo, ou nada muda.
 
@@ -186,7 +194,7 @@ de SQLite (DB Browser, Python, Power BI via ODBC). A gravação é transacional:
 - Exportar para Excel (gerar a planilha-modelo a partir do projeto)
 - Importar a planilha `.xlsx` atual
 - Comparar dois projetos lado a lado
-- Nivelamento automático de recursos (hoje a superalocação é mostrada; o ajuste é feito arrastando no Gantt)
+- Abrir arquivos `.engp` do Eng Project antigo (o formato não está documentado; hoje a troca é pelo XML do MS Project)
 
 
 ## Tecnologia

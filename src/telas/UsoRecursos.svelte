@@ -5,7 +5,7 @@
   capacidade fica em branco.
 -->
 <script>
-  import { app } from "../lib/estado.svelte.js";
+  import { app, nivelarRecursos, limparNivelamento } from "../lib/estado.svelte.js";
   import { num, pct, dataCurta, data } from "../lib/formato.js";
 
   const p = $derived(app.estado.projeto);
@@ -37,6 +37,8 @@
   <div class="painel barra-ferramentas">
     <strong>Uso de recursos</strong>
     <span class="dica">HH por semana × capacidade. Cadastre as pessoas e a função de cada uma em “Pessoas, qualificações e EPIs”.</span>
+    <button class="pequeno" onclick={nivelarRecursos} title="Atrasa tarefas até caber na capacidade">⚖ Nivelar recursos</button>
+    <button class="pequeno" disabled={!p.eap.some((e) => e.atraso_nivel > 0)} onclick={limparNivelamento}>Limpar nivelamento</button>
     <span class="espaco"></span>
     <span class="legenda"><i style="background:rgba(31,170,120,.35)"></i>até 85% <i style="background:#ffe7b3"></i>85–100%
       <i style="background:#f8c9c9"></i>superalocado <i style="background:#eef2f7"></i>sem pessoas cadastradas</span>

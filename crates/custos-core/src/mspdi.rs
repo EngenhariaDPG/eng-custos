@@ -100,6 +100,7 @@ pub fn exportar(p: &Projeto, r: &Resultado) -> String {
     x.push_str(&format!("    <Task>\n      <UID>0</UID>\n      <ID>0</ID>\n      <Name>{}</Name>\n      <OutlineLevel>0</OutlineLevel>\n\
                          \x20     <Summary>1</Summary>\n      <Start>{}</Start>\n      <Finish>{}</Finish>\n    </Task>\n",
                         esc(&cfg.nome), dt(Some(cfg.data_inicio), "08:00:00"), dt(r.resumo.data_fim, "17:00:00")));
+    let andamento = crate::calc::andamento_da_eap(p, &r.servicos);
     let mut num_etapa = 0;
     let mut num_sub = 0;
     for (i, (e, c)) in p.eap.iter().zip(r.eap.iter()).enumerate() {
@@ -141,8 +142,17 @@ pub fn exportar(p: &Projeto, r: &Resultado) -> String {
         if let Some(d) = e.data_limite {
             x.push_str(&format!("      <Deadline>{}</Deadline>\n", dt(Some(d), "17:00:00")));
         }
-        if resumo {
-            x.push_str("      <Manual>0</Manual>\n");
+        x.push_str(&format!("      <Manual>{}</Manual>\n", (e.manual && !resumo) as u8));
+        if e.atraso_nivel > 0 {
+            // atraso de nivelamento em décimos de minuto, formato 7 (dias)
+            x.push_str(&format!("      <LevelingDelay>{}</LevelingDelay>\n      <LevelingDelayFormat>7</LevelingDelayFormat>\n",
+                                (e.atraso_nivel as f64 * cfg.horas_dia * 600.0).round() as i64));
+        }
+        if let (Some(a), true) = (andamento[i].inicio_real, !resumo) {
+            x.push_str(&format!("      <ActualStart>{}</ActualStart>\n", dt(Some(a), "08:00:00")));
+        }
+        if let (Some(a), true) = (andamento[i].fim_real, !resumo) {
+            x.push_str(&format!("      <ActualFinish>{}</ActualFinish>\n", dt(Some(a), "17:00:00")));
         }
         for v in vinculos_do_item(e) {
             let Some(&pu) = uid.get(v.codigo.as_str()) else { continue };
@@ -280,6 +290,11 @@ struct XTask {
     constraint_date: String,
     deadline: String,
     notes: String,
+    manual: i64,
+    start: String,
+    leveling_delay: f64,
+    actual_start: String,
+    actual_finish: String,
     #[serde(rename = "PredecessorLink")]
     predecessoras: Vec<XLink>,
 }
@@ -497,6 +512,13 @@ pub fn importar(xml: &str, base: Projeto) -> Result<Projeto, ErroMspdi> {
         }.to_string();
         it.restricao_data = if it.restricao.is_empty() { None } else { rd };
         it.data_limite = data_de(&t.deadline);
+        // tarefa manual: guarda a data de início digitada no MS Project
+        if t.manual == 1 && t.summary == 0 {
+            it.manual = true;
+            it.inicio_manual = data_de(&t.start);
+        }
+        // atraso de nivelamento (décimos de minuto)
+        it.atraso_nivel = (t.leveling_delay / 600.0 / horas_dia).round().max(0.0) as i64;
     }
 
     // ---- recursos de trabalho -> funções; atribuições -> composições ----
@@ -531,6 +553,7 @@ pub fn importar(xml: &str, base: Projeto) -> Result<Projeto, ErroMspdi> {
             id: sid, ordem: sid, codigo: serv.clone(), sub: codigo.clone(), descricao: format!("Execução — {}", t.name.trim()),
             un: "vb".into(), qtd: "1".into(), status: if t.percent_complete >= 100.0 { "Concluído".into() }
                 else if t.percent_complete > 0.0 { "Em andamento".into() } else { "Não iniciado".into() },
+            inicio_real: data_de(&t.actual_start), fim_real: data_de(&t.actual_finish),
             pct: (t.percent_complete / 100.0).clamp(0.0, 1.0), obs: t.notes.chars().take(500).collect(), ..Default::default()
         });
         sid += 1;

@@ -105,6 +105,13 @@ pub struct ItemEap {
     pub restricao_data: Option<NaiveDate>,
     /// Data-limite: avisa (e reduz a folga) se a linha terminar depois dela.
     pub data_limite: Option<NaiveDate>,
+    /// Agendamento manual (como no MS Project): a tarefa começa em `inicio_manual`, sem olhar as
+    /// predecessoras nem as restrições. O app só avisa se ela começar antes do que os vínculos permitem.
+    pub manual: bool,
+    pub inicio_manual: Option<NaiveDate>,
+    /// Atraso de nivelamento em dias úteis, somado ao início mais cedo. Preenchido pelo comando
+    /// "Nivelar recursos" (ver [`crate::nivelamento`]) e zerado por "Limpar nivelamento".
+    pub atraso_nivel: i64,
     // ---- formato antigo (até a 1.1): convertido para `predecessoras` ao abrir ----
     pub pred1: String,
     pub pred2: String,

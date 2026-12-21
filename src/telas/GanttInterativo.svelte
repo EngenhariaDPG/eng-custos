@@ -8,7 +8,8 @@
   - Ctrl+clique seleciona várias linhas para "Vincular" (término-início em sequência) ou "Desvincular".
 -->
 <script>
-  import { app, T, salvarRegistro, ajustarTarefa, vincular, desvincular, salvarLinhaBase, exportarXml }
+  import { app, T, salvarRegistro, ajustarTarefa, vincular, desvincular, salvarLinhaBase, exportarXml,
+    nivelarRecursos, limparNivelamento }
     from "../lib/estado.svelte.js";
   import { data, dataCurta, num, moeda, pct } from "../lib/formato.js";
   import { DIA, ms, iso, somaDias, calendario, linhasDoCronograma, nomeMes } from "../lib/cronograma.js";
@@ -157,7 +158,9 @@
     return out;
   });
 
-  const corBarra = (l) => (mostrarCritico && l.critico ? "#d64545" : "#3b82d6");
+  // vermelho = crítica; verde-azulado = agendamento manual; azul = normal
+  const corBarra = (l) => (mostrarCritico && l.critico ? "#d64545" : l.registro.manual ? "#2f9e8f" : "#3b82d6");
+  const temNivelamento = $derived(p.eap.some((e) => e.atraso_nivel > 0));
   const totalCriticas = $derived(todas.filter((l) => l.critico && !l.resumo).length);
 
   function irParaHoje() {
@@ -188,6 +191,10 @@
     <button class="pequeno" disabled={selecao.length < 2} onclick={() => desvincular(selecao)}>✂ Desvincular</button>
     <button class="pequeno" onclick={() => (recolhidas = new Set(todas.filter((l) => l.resumo).map((l) => l.codigo)))}>Recolher</button>
     <button class="pequeno" onclick={() => (recolhidas = new Set())}>Expandir</button>
+    <span class="sep"></span>
+    <button class="pequeno" onclick={nivelarRecursos}
+            title="Atrasa tarefas até a mão de obra de cada função caber nas pessoas cadastradas (veja Uso de recursos)">⚖ Nivelar recursos</button>
+    <button class="pequeno" disabled={!temNivelamento} onclick={limparNivelamento}>Limpar nivelamento</button>
     <span class="espaco"></span>
     <button class="pequeno" onclick={salvarLinhaBase}>Salvar linha de base</button>
     <button class="pequeno" onclick={exportarXml}>Exportar MS Project (XML)…</button>
@@ -211,7 +218,10 @@
               {#if l.resumo}<button class="seta" onclick={(e) => { e.stopPropagation(); alternar(l.codigo); }}>{recolhidas.has(l.codigo) ? "▸" : "▾"}</button>{/if}
               {l.codigo}
             </span>
-            <span class="c-nome" class:recuo={l.sub} title={l.nome}>{l.marco ? "◆ " : ""}{l.nome}</span>
+            <span class="c-nome" class:recuo={l.sub} title={l.nome}>
+              {#if l.registro.manual}<span class="selo" title="Agendamento manual">M</span>{/if}
+              {#if l.registro.atraso_nivel > 0}<span class="selo nivel" title="Atrasada {l.registro.atraso_nivel} d.u. pelo nivelamento">⚖{l.registro.atraso_nivel}</span>{/if}
+              {l.marco ? "◆ " : ""}{l.nome}</span>
             <span class="c-dur">
               {#if l.resumo}{l.dias}d{:else}
                 {#key l.registro.duracao}
@@ -370,6 +380,8 @@ Arraste para mudar o início; arraste a ponta direita para mudar a duração.</t
         · {selecionada.registro.restricao} {data(selecionada.registro.restricao_data)}
         <button class="pequeno" onclick={() => editar(selecionada, "restricao", "")}>Tirar restrição</button>
       {/if}
+      {#if selecionada.registro.atraso_nivel > 0}· atraso de nivelamento {selecionada.registro.atraso_nivel} d.u.{/if}
+      {#if selecionada.registro.manual}· agendamento manual{/if}
       {#if selecionada.avisos.length}<span class="alerta">· {selecionada.avisos.join("; ")}</span>{/if}
     {:else}
       {linhas.length} linhas · {totalCriticas} tarefas críticas · término {data(r.resumo.data_fim)} ({r.resumo.prazo_du} d.u.)
@@ -410,6 +422,9 @@ Arraste para mudar o início; arraste a ponta direita para mudar a duração.</t
   .c-dur input { text-align: right; }
   .lin input:hover { border-color: var(--borda); background: #fff; }
   .lin input:focus { border-color: var(--destaque); background: #fff; outline: none; }
+  .selo { display: inline-block; font-size: 9.5px; font-weight: 700; padding: 0 3px; margin-right: 3px; border-radius: 3px;
+    background: #e8ecf2; color: #3a4352; padding-left: 3px !important; }
+  .selo.nivel { background: #fff1d6; color: #8a5a00; }
   .seta { border: none; background: none; padding: 0 2px; font-size: 11px; }
   .gantt-grafico { flex: 1; overflow-x: auto; overflow-y: hidden; }
   svg { display: block; user-select: none; }

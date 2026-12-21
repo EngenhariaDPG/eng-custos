@@ -162,8 +162,29 @@ struct Aresta {
     lag: i64,
 }
 
-/// Programa a EAP inteira. Devolve um item por linha, na mesma ordem.
+/// Andamento real de uma linha da EAP (vem dos serviços dela: datas reais e % concluído).
+#[derive(Debug, Clone, Copy, Default)]
+pub struct Andamento {
+    /// Início real (o mais cedo dos serviços).
+    pub inicio_real: Option<NaiveDate>,
+    /// Término real: só quando todos os serviços da linha estão concluídos.
+    pub fim_real: Option<NaiveDate>,
+    /// Fração concluída (0 a 1).
+    pub pct: f64,
+}
+
+/// Programa a EAP inteira só pelo plano (sem datas reais). Devolve um item por linha, na mesma ordem.
 pub fn programar(eap: &[ItemEap], cal: &Calendario, inicio: NaiveDate) -> Vec<Programado> {
+    programar_com(eap, cal, inicio, &[], None)
+}
+
+/// Programa a EAP considerando o andamento real (mesma ordem da EAP; pode ser vazio) e a data de status:
+/// - tarefa com início real começa nessa data;
+/// - tarefa concluída termina no término real (e deixa de ser crítica);
+/// - tarefa começada e não concluída tem o restante reprogramado a partir da data de status
+///   (`hoje`), como o "reprogramar trabalho não concluído" do MS Project.
+pub fn programar_com(eap: &[ItemEap], cal: &Calendario, inicio: NaiveDate, andamento: &[Andamento],
+                     hoje: Option<NaiveDate>) -> Vec<Programado> {
     let tl = LinhaDoTempo::nova(cal, inicio);
     let n = eap.len();
     let mut out = vec![Programado::default(); n];
@@ -254,6 +275,9 @@ pub fn programar(eap: &[ItemEap], cal: &Calendario, inicio: NaiveDate) -> Vec<Pr
     let restr = |i: usize| (eap[i].restricao.trim().to_string(), eap[i].restricao_data);
     let mut s = vec![0i64; n];
     let mut f = vec![0i64; n];
+    let mut concluida = vec![false; n];
+    // início mais cedo permitido só pelos vínculos (para avisar tarefas manuais e restrições rígidas)
+    let mut cedo_vinc = vec![i64::MIN; n];
     for &i in &ordem {
         let d = dur(i);
         let mut ini = 0i64;
@@ -269,6 +293,7 @@ pub fn programar(eap: &[ItemEap], cal: &Calendario, inicio: NaiveDate) -> Vec<Pr
                 TipoVinculo::IT => s[a.de] + a.lag - d,
             };
             ini = ini.max(limite);
+            cedo_vinc[i] = cedo_vinc[i].max(limite);
         }
         let (r, rd) = restr(i);
         if let Some(rd) = rd {
@@ -280,9 +305,37 @@ pub fn programar(eap: &[ItemEap], cal: &Calendario, inicio: NaiveDate) -> Vec<Pr
                 _ => {}
             }
         }
+        // atraso de nivelamento: empurra o início, como o "atraso de redistribuição" do MS Project
+        ini += eap[i].atraso_nivel.max(0);
+        // agendamento manual: a data digitada manda
+        if eap[i].manual {
+            if let Some(dm) = eap[i].inicio_manual {
+                ini = tl.indice(dm);
+            }
+        }
+        let mut fim = ini + d;
+        // andamento real
+        if let Some(a) = andamento.get(i) {
+            if let Some(ir) = a.inicio_real {
+                ini = tl.indice(ir);
+                fim = ini + d;
+            }
+            if let Some(fr) = a.fim_real {
+                fim = (tl.indice(fr) + 1).max(ini);
+                concluida[i] = true;
+            } else if a.inicio_real.is_some() {
+                if let Some(h) = hoje {
+                    // o que falta (em dias) é feito a partir da data de status
+                    let falta = (d as f64 * (1.0 - a.pct.clamp(0.0, 1.0))).ceil() as i64;
+                    fim = fim.max(tl.indice(h) + falta);
+                }
+            }
+        }
         s[i] = ini;
-        f[i] = ini + d;
+        f[i] = fim;
     }
+    // duração efetiva (pode mudar com as datas reais); usada na passada para trás
+    let dur = |i: usize| f[i] - s[i];
     let fim_projeto = folhas.iter().map(|&i| f[i]).max().unwrap_or(0);
 
     // ---- passada para trás ----
@@ -346,7 +399,10 @@ pub fn programar(eap: &[ItemEap], cal: &Calendario, inicio: NaiveDate) -> Vec<Pr
         p.fim_tarde = Some(data_fim(ls, lf[i]));
         p.folga_total = ls - s[i];
         p.folga_livre = folga_livre.max(0);
-        p.critico = p.folga_total <= 0;
+        p.critico = p.folga_total <= 0 && !concluida[i];
+        if eap[i].manual && eap[i].inicio_manual.is_some() && cedo_vinc[i] > s[i] {
+            p.avisos.push("Tarefa manual começa antes do que as predecessoras permitem".into());
+        }
         if let (Some(dl), Some(fim)) = (eap[i].data_limite, p.fim) {
             if fim > dl {
                 p.avisos.push(format!("Termina depois da data-limite ({})", dl.format("%d/%m/%Y")));

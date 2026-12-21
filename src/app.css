@@ -1,0 +1,61 @@
+/* Eng Custos — estilo da suíte Eng (aparência de programa técnico/CAD).
+   Cores ficam em variáveis: para mudar o destaque, altere --destaque. */
+:root {
+  --barra: #161f2e;          /* barra de título e menu */
+  --lateral: #1d2738;        /* barra lateral */
+  --lateral-texto: #b9c3d3;
+  --fundo: #eceff3;          /* área de trabalho */
+  --painel: #ffffff;
+  --borda: #d3d8e0;
+  --borda-forte: #b8c0cc;
+  --texto: #1d2430;
+  --texto-2: #5c6675;
+  --destaque: #1faa78;       /* verde Eng Custos */
+  --destaque-2: #f2a600;     /* âmbar */
+  --perigo: #d64545;
+  --aviso-fundo: #fff4e0;
+  --entrada: #0b4fd6;        /* texto de valor digitado (como o azul da planilha) */
+  --calc-fundo: #f5f6f8;     /* coluna calculada */
+  --etapa-fundo: #e6eef9;
+  --sel: #d7ecff;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  font-size: 13px;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+* { box-sizing: border-box; }
+html, body, #app { margin: 0; height: 100%; overflow: hidden; }
+
+button {
+  font: inherit; cursor: pointer; border: 1px solid var(--borda-forte); background: #fff;
+  color: var(--texto); padding: 5px 10px; border-radius: 4px; display: inline-flex; align-items: center; gap: 6px;
+}
+button:hover:not(:disabled) { border-color: var(--destaque); color: #0d7a54; }
+button:disabled { opacity: 0.45; cursor: default; }
+button.primario { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+button.primario:hover { background: #179064; color: #fff; }
+button.perigo:hover:not(:disabled) { border-color: var(--perigo); color: var(--perigo); }
+button.pequeno { padding: 2px 7px; font-size: 12px; }
+
+input, select, textarea { font: inherit; color: var(--texto); }
+
+h1, h2, h3 { margin: 0; font-weight: 600; }
+h2 { font-size: 16px; }
+h3 { font-size: 13px; color: var(--texto-2); text-transform: uppercase; letter-spacing: 0.04em; }
+
+.painel { background: var(--painel); border: 1px solid var(--borda); border-radius: 6px; }
+.barra-ferramentas { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; padding: 8px 10px;
+  border-bottom: 1px solid var(--borda); background: #fafbfc; border-radius: 6px 6px 0 0; }
+.barra-ferramentas .espaco { flex: 1; }
+.dica { color: var(--texto-2); font-size: 12px; }
+.tela { height: 100%; display: flex; flex-direction: column; gap: 10px; padding: 12px; overflow: hidden; }
+.rolar { overflow: auto; }
+.cresce { flex: 1; min-height: 0; }
+.linha { display: flex; gap: 10px; }
+.abas { display: flex; gap: 2px; border-bottom: 1px solid var(--borda); }
+.abas button { border: none; border-bottom: 2px solid transparent; border-radius: 0; background: none; padding: 8px 14px; }
+.abas button.ativa { border-bottom-color: var(--destaque); color: #0d7a54; font-weight: 600; }
+.ok { color: #0d7a54; }
+.ruim { color: var(--perigo); font-weight: 600; }
+.alerta { color: #b06d00; font-weight: 600; }

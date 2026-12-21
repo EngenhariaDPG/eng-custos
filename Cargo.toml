@@ -1,0 +1,27 @@
+# Workspace do Eng Custos
+# - crates/custos-core : modelo de dados, arquivo .engcusto (SQLite) e motor de cálculo (sem interface)
+# - src-tauri          : aplicativo desktop (Tauri 2) que expõe o motor para a interface Svelte
+[workspace]
+resolver = "2"
+members = ["crates/custos-core", "src-tauri"]
+
+[workspace.package]
+version = "1.2.0"
+edition = "2021"
+authors = ["DPG Engenharia Mecânica"]
+license = "Proprietary"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["serde", "clock", "std"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+evalexpr = "11"
+thiserror = "1"
+quick-xml = { version = "0.37", features = ["serialize"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

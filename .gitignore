@@ -24,3 +24,6 @@ Thumbs.db
 .env.*
 *.pem
 *.key
+
+# --- Projetos do usuário (podem ter dados de cliente) ---
+*.engcusto

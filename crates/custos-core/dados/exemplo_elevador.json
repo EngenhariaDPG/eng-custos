@@ -1,0 +1,6832 @@
+{
+ "config": {
+  "nome": "Elevador de cremalheira 1.500 kg — kit 30 m",
+  "data_inicio": "2027-01-04",
+  "horas_dia": 8.8,
+  "encargos": 0.72,
+  "horas_mes": 220.0,
+  "p_kwh": 0.98,
+  "cif_pct": 0.25,
+  "conting": 0.04,
+  "impostos": 0.12,
+  "margem": 0.18,
+  "n_lote": 1.0,
+  "linha_base_em": null,
+  "dias_semana": "1111100"
+ },
+ "parametros": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "nome": "N_Torre",
+   "descricao": "Elementos de torre de 1,508 m",
+   "valor": "20"
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "nome": "AlturaTorre",
+   "descricao": "Altura do mastro (m)",
+   "valor": "N_Torre*1.508"
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "nome": "N_Ancor",
+   "descricao": "Ancoragens",
+   "valor": "8"
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "nome": "N_Cancela",
+   "descricao": "Cancelas de pavimento",
+   "valor": "10"
+  }
+ ],
+ "feriados": [
+  {
+   "id": 1,
+   "data": "2027-01-01",
+   "descricao": "Confraternização",
+   "trabalha": false
+  },
+  {
+   "id": 2,
+   "data": "2027-02-08",
+   "descricao": "Carnaval",
+   "trabalha": false
+  },
+  {
+   "id": 3,
+   "data": "2027-02-09",
+   "descricao": "Carnaval",
+   "trabalha": false
+  },
+  {
+   "id": 4,
+   "data": "2027-03-26",
+   "descricao": "Sexta-feira Santa",
+   "trabalha": false
+  },
+  {
+   "id": 5,
+   "data": "2027-04-21",
+   "descricao": "Tiradentes",
+   "trabalha": false
+  },
+  {
+   "id": 6,
+   "data": "2027-05-01",
+   "descricao": "Dia do Trabalho",
+   "trabalha": false
+  },
+  {
+   "id": 7,
+   "data": "2027-05-27",
+   "descricao": "Corpus Christi",
+   "trabalha": false
+  },
+  {
+   "id": 8,
+   "data": "2027-05-31",
+   "descricao": "Aniversário de Juiz de Fora",
+   "trabalha": false
+  },
+  {
+   "id": 9,
+   "data": "2027-06-13",
+   "descricao": "Santo Antônio (JF)",
+   "trabalha": false
+  },
+  {
+   "id": 10,
+   "data": "2027-09-07",
+   "descricao": "Independência",
+   "trabalha": false
+  },
+  {
+   "id": 11,
+   "data": "2027-10-12",
+   "descricao": "N. Sra. Aparecida",
+   "trabalha": false
+  },
+  {
+   "id": 12,
+   "data": "2027-11-02",
+   "descricao": "Finados",
+   "trabalha": false
+  },
+  {
+   "id": 13,
+   "data": "2027-11-15",
+   "descricao": "República",
+   "trabalha": false
+  },
+  {
+   "id": 14,
+   "data": "2027-11-20",
+   "descricao": "Consciência Negra",
+   "trabalha": false
+  },
+  {
+   "id": 15,
+   "data": "2027-12-25",
+   "descricao": "Natal",
+   "trabalha": false
+  },
+  {
+   "id": 16,
+   "data": "2028-01-01",
+   "descricao": "Confraternização",
+   "trabalha": false
+  },
+  {
+   "id": 17,
+   "data": "2028-02-28",
+   "descricao": "Carnaval",
+   "trabalha": false
+  },
+  {
+   "id": 18,
+   "data": "2028-02-29",
+   "descricao": "Carnaval",
+   "trabalha": false
+  },
+  {
+   "id": 19,
+   "data": "2028-04-14",
+   "descricao": "Sexta-feira Santa",
+   "trabalha": false
+  },
+  {
+   "id": 20,
+   "data": "2028-04-21",
+   "descricao": "Tiradentes",
+   "trabalha": false
+  },
+  {
+   "id": 21,
+   "data": "2028-05-01",
+   "descricao": "Dia do Trabalho",
+   "trabalha": false
+  },
+  {
+   "id": 22,
+   "data": "2028-05-31",
+   "descricao": "Aniversário de Juiz de Fora",
+   "trabalha": false
+  },
+  {
+   "id": 23,
+   "data": "2028-06-13",
+   "descricao": "Santo Antônio (JF)",
+   "trabalha": false
+  },
+  {
+   "id": 24,
+   "data": "2028-06-15",
+   "descricao": "Corpus Christi",
+   "trabalha": false
+  },
+  {
+   "id": 25,
+   "data": "2028-09-07",
+   "descricao": "Independência",
+   "trabalha": false
+  },
+  {
+   "id": 26,
+   "data": "2028-10-12",
+   "descricao": "N. Sra. Aparecida",
+   "trabalha": false
+  },
+  {
+   "id": 27,
+   "data": "2028-11-02",
+   "descricao": "Finados",
+   "trabalha": false
+  },
+  {
+   "id": 28,
+   "data": "2028-11-15",
+   "descricao": "República",
+   "trabalha": false
+  },
+  {
+   "id": 29,
+   "data": "2028-11-20",
+   "descricao": "Consciência Negra",
+   "trabalha": false
+  },
+  {
+   "id": 30,
+   "data": "2028-12-25",
+   "descricao": "Natal",
+   "trabalha": false
+  }
+ ],
+ "eap": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "E01",
+   "descricao": "Engenharia e projeto",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "E01.01",
+   "descricao": "Concepção, cálculo e memorial",
+   "duracao": 8,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "E01.02",
+   "descricao": "Modelagem 3D, detalhamento e desenhos",
+   "duracao": 7,
+   "predecessoras": "E01.01",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "E02",
+   "descricao": "Suprimentos",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "E02.01",
+   "descricao": "Cotações, pedidos e ordens de fabricação",
+   "duracao": 5,
+   "predecessoras": "E01",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "E02.02",
+   "descricao": "Espera de componentes comprados (lead time)",
+   "duracao": 40,
+   "predecessoras": "E02.01",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "E03",
+   "descricao": "Corte e preparação",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "E03.01",
+   "descricao": "Corte de perfis, tubos e chapas",
+   "duracao": 5,
+   "predecessoras": "E02.01TI+5",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "E03.02",
+   "descricao": "Furação, chanfro e dobra",
+   "duracao": 3,
+   "predecessoras": "E03.01",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "E04",
+   "descricao": "Usinagem",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "codigo": "E04.01",
+   "descricao": "Usinagem de eixos, buchas e placas",
+   "duracao": 8,
+   "predecessoras": "E02.01TI+5",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "codigo": "E05",
+   "descricao": "Mastro e ancoragens",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 13,
+   "ordem": 13,
+   "codigo": "E05.01",
+   "descricao": "Gabarito de soldagem do elemento",
+   "duracao": 3,
+   "predecessoras": "E03.01",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 14,
+   "ordem": 14,
+   "codigo": "E05.02",
+   "descricao": "Fabricação dos elementos de torre",
+   "duracao": 9,
+   "predecessoras": "E05.01; E03.02",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 15,
+   "ordem": 15,
+   "codigo": "E05.03",
+   "descricao": "Fabricação das ancoragens",
+   "duracao": 3,
+   "predecessoras": "E05.02",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 16,
+   "ordem": 16,
+   "codigo": "E06",
+   "descricao": "Cabine",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 17,
+   "ordem": 17,
+   "codigo": "E06.01",
+   "descricao": "Estrutura da cabine",
+   "duracao": 8,
+   "predecessoras": "E03.02",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 18,
+   "ordem": 18,
+   "codigo": "E06.02",
+   "descricao": "Piso, fechamentos, portas e rampas",
+   "duracao": 6,
+   "predecessoras": "E06.01",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 19,
+   "ordem": 19,
+   "codigo": "E07",
+   "descricao": "Base, cercado e cancelas",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 20,
+   "ordem": 20,
+   "codigo": "E07.01",
+   "descricao": "Base e cercado",
+   "duracao": 5,
+   "predecessoras": "E05.03",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 21,
+   "ordem": 21,
+   "codigo": "E07.02",
+   "descricao": "Cancelas de pavimento",
+   "duracao": 4,
+   "predecessoras": "E07.01",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 22,
+   "ordem": 22,
+   "codigo": "E08",
+   "descricao": "Inspeção de qualidade",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 23,
+   "ordem": 23,
+   "codigo": "E08.01",
+   "descricao": "Inspeção de soldas, END e dimensional",
+   "duracao": 2,
+   "predecessoras": "E05; E06; E07",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 24,
+   "ordem": 24,
+   "codigo": "E09",
+   "descricao": "Tratamento superficial",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 25,
+   "ordem": 25,
+   "codigo": "E09.01",
+   "descricao": "Galvanização do mastro e ancoragens",
+   "duracao": 7,
+   "predecessoras": "E08",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 26,
+   "ordem": 26,
+   "codigo": "E09.02",
+   "descricao": "Jateamento e pintura (cabine, base, cancelas)",
+   "duracao": 6,
+   "predecessoras": "E08",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 27,
+   "ordem": 27,
+   "codigo": "E10",
+   "descricao": "Montagem mecânica",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 28,
+   "ordem": 28,
+   "codigo": "E10.01",
+   "descricao": "Montagem da cabine (acionamento, paraquedas, portas)",
+   "duracao": 6,
+   "predecessoras": "E09.02; E04; E02.02",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 29,
+   "ordem": 29,
+   "codigo": "E10.02",
+   "descricao": "Fixação das cremalheiras no mastro",
+   "duracao": 2,
+   "predecessoras": "E09.01; E02.02",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 30,
+   "ordem": 30,
+   "codigo": "E11",
+   "descricao": "Elétrica e comando",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 31,
+   "ordem": 31,
+   "codigo": "E11.01",
+   "descricao": "Montagem e programação do painel",
+   "duracao": 6,
+   "predecessoras": "E02.02",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 32,
+   "ordem": 32,
+   "codigo": "E11.02",
+   "descricao": "Instalação elétrica na cabine",
+   "duracao": 5,
+   "predecessoras": "E10.01; E11.01",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 33,
+   "ordem": 33,
+   "codigo": "E12",
+   "descricao": "Testes em fábrica",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 34,
+   "ordem": 34,
+   "codigo": "E12.01",
+   "descricao": "Pré-montagem e testes de carga e de queda",
+   "duracao": 4,
+   "predecessoras": "E11.02; E10.02",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 35,
+   "ordem": 35,
+   "codigo": "E13",
+   "descricao": "Documentação",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 36,
+   "ordem": 36,
+   "codigo": "E13.01",
+   "descricao": "Manual, laudo, ART e data book",
+   "duracao": 5,
+   "predecessoras": "E12",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 37,
+   "ordem": 37,
+   "codigo": "E14",
+   "descricao": "Expedição",
+   "duracao": 0,
+   "predecessoras": "",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 38,
+   "ordem": 38,
+   "codigo": "E14.01",
+   "descricao": "Desmontagem, embalagem e carregamento",
+   "duracao": 2,
+   "predecessoras": "E12",
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": null
+  },
+  {
+   "id": 39,
+   "ordem": 39,
+   "codigo": "E14.02",
+   "descricao": "Entrega ao cliente (marco)",
+   "predecessoras": "E13; E14.01",
+   "duracao": 0,
+   "restricao": "",
+   "restricao_data": null,
+   "data_limite": "2027-05-07"
+  }
+ ],
+ "servicos": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "S0101",
+   "sub": "E01.01",
+   "descricao": "Memorial de cálculo e dimensionamento (NBR 16200, NR-18, NR-12)",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": true,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P01",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "S0102",
+   "sub": "E01.02",
+   "descricao": "Modelagem 3D, desenhos de fabricação e lista de peças",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": true,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P01",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "S0201",
+   "sub": "E02.01",
+   "descricao": "Cotações, pedidos, programação e inspeção de recebimento",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P03",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "S0202",
+   "sub": "E02.02",
+   "descricao": "Follow-up de entregas dos itens críticos",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P03",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "S0301",
+   "sub": "E03.01",
+   "descricao": "Corte de perfis e chapas (cabine, base, cancelas)",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P04",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "S0302",
+   "sub": "E03.01",
+   "descricao": "Corte de montantes e diagonais do mastro",
+   "un": "un",
+   "qtd": "N_Torre",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P04",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "S0303",
+   "sub": "E03.02",
+   "descricao": "Furação, chanfro e dobra de chapas",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P04",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "S0304",
+   "sub": "E03.02",
+   "descricao": "Furação de flanges do mastro",
+   "un": "un",
+   "qtd": "N_Torre",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P04",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "S0401",
+   "sub": "E04.01",
+   "descricao": "Torneamento de eixos, buchas e espaçadores",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P09",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "S0402",
+   "sub": "E04.01",
+   "descricao": "Placa de acionamento e suportes do paraquedas",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P09",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "codigo": "S0501",
+   "sub": "E05.01",
+   "descricao": "Gabarito de soldagem do elemento de torre",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": true,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P05",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "codigo": "S0502",
+   "sub": "E05.02",
+   "descricao": "Elemento de torre soldado (1,508 m)",
+   "un": "un",
+   "qtd": "N_Torre",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P05",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 13,
+   "ordem": 13,
+   "codigo": "S0503",
+   "sub": "E05.03",
+   "descricao": "Ancoragem soldada",
+   "un": "un",
+   "qtd": "N_Ancor",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P05",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 14,
+   "ordem": 14,
+   "codigo": "S0601",
+   "sub": "E06.01",
+   "descricao": "Estrutura da cabine (chassi, colunas, teto)",
+   "un": "un",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P05",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 15,
+   "ordem": 15,
+   "codigo": "S0602",
+   "sub": "E06.02",
+   "descricao": "Piso, fechamentos em tela, portas e rampas",
+   "un": "un",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P05",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 16,
+   "ordem": 16,
+   "codigo": "S0701",
+   "sub": "E07.01",
+   "descricao": "Base e cercado",
+   "un": "un",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P06",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 17,
+   "ordem": 17,
+   "codigo": "S0702",
+   "sub": "E07.02",
+   "descricao": "Cancela de pavimento",
+   "un": "un",
+   "qtd": "N_Cancela",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P06",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 18,
+   "ordem": 18,
+   "codigo": "S0801",
+   "sub": "E08.01",
+   "descricao": "Inspeção visual, END e liberação de engenharia",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P15",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 19,
+   "ordem": 19,
+   "codigo": "S0901",
+   "sub": "E09.01",
+   "descricao": "Galvanização a fogo (mastro, suportes e ancoragens)",
+   "un": "kg",
+   "qtd": "(N_Torre*87.5+N_Ancor*42)*1.06",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P10",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 20,
+   "ordem": 20,
+   "codigo": "S0902",
+   "sub": "E09.01",
+   "descricao": "Expedição e recebimento da galvanização",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P10",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 21,
+   "ordem": 21,
+   "codigo": "S0903",
+   "sub": "E09.02",
+   "descricao": "Jateamento e pintura epóxi + PU",
+   "un": "m²",
+   "qtd": "73",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P10",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 22,
+   "ordem": 22,
+   "codigo": "S1001",
+   "sub": "E10.01",
+   "descricao": "Montagem de acionamento, roletes, paraquedas e portas",
+   "un": "un",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P11",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 23,
+   "ordem": 23,
+   "codigo": "S1002",
+   "sub": "E10.02",
+   "descricao": "Fixação da cremalheira no elemento de torre",
+   "un": "un",
+   "qtd": "N_Torre",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P11",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 24,
+   "ordem": 24,
+   "codigo": "S1101",
+   "sub": "E11.01",
+   "descricao": "Montagem e programação do painel",
+   "un": "un",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P13",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 25,
+   "ordem": 25,
+   "codigo": "S1102",
+   "sub": "E11.02",
+   "descricao": "Instalação elétrica na cabine",
+   "un": "un",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P13",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 26,
+   "ordem": 26,
+   "codigo": "S1103",
+   "sub": "E11.02",
+   "descricao": "Botoeira de chamada de pavimento",
+   "un": "un",
+   "qtd": "N_Cancela",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P13",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 27,
+   "ordem": 27,
+   "codigo": "S1201",
+   "sub": "E12.01",
+   "descricao": "Mastro de teste, testes de carga (125%/110%) e de queda",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P01",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 28,
+   "ordem": 28,
+   "codigo": "S1301",
+   "sub": "E13.01",
+   "descricao": "Manual, livro de inspeção, laudo, ART e data book",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P01",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  },
+  {
+   "id": 29,
+   "ordem": 29,
+   "codigo": "S1401",
+   "sub": "E14.01",
+   "descricao": "Desmontagem, embalagem e carregamento",
+   "un": "vb",
+   "qtd": "1",
+   "nao_recorrente": false,
+   "direto_mat": 0.0,
+   "direto_con": 0.0,
+   "direto_mo": 0.0,
+   "direto_eq": 0.0,
+   "direto_ter": 0.0,
+   "obs": "",
+   "responsavel": "P11",
+   "status": "Não iniciado",
+   "pct": 0.0,
+   "inicio_real": null,
+   "fim_real": null
+  }
+ ],
+ "composicoes": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "servico": "S0101",
+   "tipo": "Mão de obra",
+   "insumo": "ENG",
+   "coef": "72",
+   "obs": ""
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "servico": "S0101",
+   "tipo": "Equipamento",
+   "insumo": "EQ11",
+   "coef": "20",
+   "obs": ""
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "servico": "S0102",
+   "tipo": "Mão de obra",
+   "insumo": "PRJ",
+   "coef": "120",
+   "obs": ""
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "servico": "S0102",
+   "tipo": "Equipamento",
+   "insumo": "EQ11",
+   "coef": "120",
+   "obs": ""
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "servico": "S0201",
+   "tipo": "Mão de obra",
+   "insumo": "PCP",
+   "coef": "48",
+   "obs": ""
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "servico": "S0201",
+   "tipo": "Mão de obra",
+   "insumo": "QUA",
+   "coef": "8",
+   "obs": ""
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "servico": "S0201",
+   "tipo": "Terceiro",
+   "insumo": "T001",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "servico": "S0202",
+   "tipo": "Mão de obra",
+   "insumo": "PCP",
+   "coef": "12",
+   "obs": ""
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "servico": "S0301",
+   "tipo": "Mão de obra",
+   "insumo": "CAL",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "servico": "S0301",
+   "tipo": "Equipamento",
+   "insumo": "EQ02",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "servico": "S0301",
+   "tipo": "Equipamento",
+   "insumo": "EQ03",
+   "coef": "10",
+   "obs": ""
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "servico": "S0301",
+   "tipo": "Consumível",
+   "insumo": "C003",
+   "coef": "60",
+   "obs": ""
+  },
+  {
+   "id": 13,
+   "ordem": 13,
+   "servico": "S0301",
+   "tipo": "Consumível",
+   "insumo": "C008",
+   "coef": "2",
+   "obs": ""
+  },
+  {
+   "id": 14,
+   "ordem": 14,
+   "servico": "S0301",
+   "tipo": "Consumível",
+   "insumo": "C009",
+   "coef": "6",
+   "obs": ""
+  },
+  {
+   "id": 15,
+   "ordem": 15,
+   "servico": "S0301",
+   "tipo": "Terceiro",
+   "insumo": "T002",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 16,
+   "ordem": 16,
+   "servico": "S0301",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 17,
+   "ordem": 17,
+   "servico": "S0302",
+   "tipo": "Mão de obra",
+   "insumo": "CAL",
+   "coef": "1.2",
+   "obs": ""
+  },
+  {
+   "id": 18,
+   "ordem": 18,
+   "servico": "S0302",
+   "tipo": "Equipamento",
+   "insumo": "EQ02",
+   "coef": "1.0",
+   "obs": ""
+  },
+  {
+   "id": 19,
+   "ordem": 19,
+   "servico": "S0302",
+   "tipo": "Consumível",
+   "insumo": "C003",
+   "coef": "2",
+   "obs": ""
+  },
+  {
+   "id": 20,
+   "ordem": 20,
+   "servico": "S0302",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "1.2",
+   "obs": ""
+  },
+  {
+   "id": 21,
+   "ordem": 21,
+   "servico": "S0303",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 22,
+   "ordem": 22,
+   "servico": "S0303",
+   "tipo": "Equipamento",
+   "insumo": "EQ04",
+   "coef": "30",
+   "obs": ""
+  },
+  {
+   "id": 23,
+   "ordem": 23,
+   "servico": "S0303",
+   "tipo": "Equipamento",
+   "insumo": "EQ05",
+   "coef": "10",
+   "obs": ""
+  },
+  {
+   "id": 24,
+   "ordem": 24,
+   "servico": "S0303",
+   "tipo": "Consumível",
+   "insumo": "C010",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 25,
+   "ordem": 25,
+   "servico": "S0303",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 26,
+   "ordem": 26,
+   "servico": "S0304",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "1.0",
+   "obs": ""
+  },
+  {
+   "id": 27,
+   "ordem": 27,
+   "servico": "S0304",
+   "tipo": "Equipamento",
+   "insumo": "EQ04",
+   "coef": "1.0",
+   "obs": ""
+  },
+  {
+   "id": 28,
+   "ordem": 28,
+   "servico": "S0304",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "1.0",
+   "obs": ""
+  },
+  {
+   "id": 29,
+   "ordem": 29,
+   "servico": "S0401",
+   "tipo": "Material",
+   "insumo": "M010",
+   "coef": "60",
+   "obs": ""
+  },
+  {
+   "id": 30,
+   "ordem": 30,
+   "servico": "S0401",
+   "tipo": "Mão de obra",
+   "insumo": "USI",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 31,
+   "ordem": 31,
+   "servico": "S0401",
+   "tipo": "Equipamento",
+   "insumo": "EQ06",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 32,
+   "ordem": 32,
+   "servico": "S0401",
+   "tipo": "Consumível",
+   "insumo": "C011",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 33,
+   "ordem": 33,
+   "servico": "S0401",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 34,
+   "ordem": 34,
+   "servico": "S0402",
+   "tipo": "Mão de obra",
+   "insumo": "USI",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 35,
+   "ordem": 35,
+   "servico": "S0402",
+   "tipo": "Equipamento",
+   "insumo": "EQ07",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 36,
+   "ordem": 36,
+   "servico": "S0402",
+   "tipo": "Terceiro",
+   "insumo": "T003",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 37,
+   "ordem": 37,
+   "servico": "S0402",
+   "tipo": "Terceiro",
+   "insumo": "T004",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 38,
+   "ordem": 38,
+   "servico": "S0402",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 39,
+   "ordem": 39,
+   "servico": "S0501",
+   "tipo": "Material",
+   "insumo": "M011",
+   "coef": "180",
+   "obs": ""
+  },
+  {
+   "id": 40,
+   "ordem": 40,
+   "servico": "S0501",
+   "tipo": "Mão de obra",
+   "insumo": "CAL",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 41,
+   "ordem": 41,
+   "servico": "S0501",
+   "tipo": "Mão de obra",
+   "insumo": "SOL",
+   "coef": "16",
+   "obs": ""
+  },
+  {
+   "id": 42,
+   "ordem": 42,
+   "servico": "S0501",
+   "tipo": "Equipamento",
+   "insumo": "EQ01",
+   "coef": "16",
+   "obs": ""
+  },
+  {
+   "id": 43,
+   "ordem": 43,
+   "servico": "S0501",
+   "tipo": "Equipamento",
+   "insumo": "EQ08",
+   "coef": "4",
+   "obs": ""
+  },
+  {
+   "id": 44,
+   "ordem": 44,
+   "servico": "S0501",
+   "tipo": "Consumível",
+   "insumo": "C001",
+   "coef": "3.24",
+   "obs": ""
+  },
+  {
+   "id": 45,
+   "ordem": 45,
+   "servico": "S0501",
+   "tipo": "Consumível",
+   "insumo": "C002",
+   "coef": "1.458",
+   "obs": ""
+  },
+  {
+   "id": 46,
+   "ordem": 46,
+   "servico": "S0501",
+   "tipo": "Consumível",
+   "insumo": "C004",
+   "coef": "3.0",
+   "obs": ""
+  },
+  {
+   "id": 47,
+   "ordem": 47,
+   "servico": "S0501",
+   "tipo": "Consumível",
+   "insumo": "C005",
+   "coef": "2.25",
+   "obs": ""
+  },
+  {
+   "id": 48,
+   "ordem": 48,
+   "servico": "S0501",
+   "tipo": "Consumível",
+   "insumo": "C006",
+   "coef": "2.16",
+   "obs": ""
+  },
+  {
+   "id": 49,
+   "ordem": 49,
+   "servico": "S0501",
+   "tipo": "Consumível",
+   "insumo": "C007",
+   "coef": "0.324",
+   "obs": ""
+  },
+  {
+   "id": 50,
+   "ordem": 50,
+   "servico": "S0501",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 51,
+   "ordem": 51,
+   "servico": "S0502",
+   "tipo": "Material",
+   "insumo": "M007",
+   "coef": "50.5",
+   "obs": ""
+  },
+  {
+   "id": 52,
+   "ordem": 52,
+   "servico": "S0502",
+   "tipo": "Material",
+   "insumo": "M002",
+   "coef": "28",
+   "obs": ""
+  },
+  {
+   "id": 53,
+   "ordem": 53,
+   "servico": "S0502",
+   "tipo": "Material",
+   "insumo": "M004",
+   "coef": "9",
+   "obs": ""
+  },
+  {
+   "id": 54,
+   "ordem": 54,
+   "servico": "S0502",
+   "tipo": "Mão de obra",
+   "insumo": "CAL",
+   "coef": "1.5",
+   "obs": ""
+  },
+  {
+   "id": 55,
+   "ordem": 55,
+   "servico": "S0502",
+   "tipo": "Mão de obra",
+   "insumo": "SOL",
+   "coef": "4.3",
+   "obs": ""
+  },
+  {
+   "id": 56,
+   "ordem": 56,
+   "servico": "S0502",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "2.0",
+   "obs": ""
+  },
+  {
+   "id": 57,
+   "ordem": 57,
+   "servico": "S0502",
+   "tipo": "Equipamento",
+   "insumo": "EQ01",
+   "coef": "4.3",
+   "obs": ""
+  },
+  {
+   "id": 58,
+   "ordem": 58,
+   "servico": "S0502",
+   "tipo": "Equipamento",
+   "insumo": "EQ10",
+   "coef": "2.0",
+   "obs": ""
+  },
+  {
+   "id": 59,
+   "ordem": 59,
+   "servico": "S0502",
+   "tipo": "Equipamento",
+   "insumo": "EQ08",
+   "coef": "0.3",
+   "obs": ""
+  },
+  {
+   "id": 60,
+   "ordem": 60,
+   "servico": "S0502",
+   "tipo": "Consumível",
+   "insumo": "C001",
+   "coef": "1.575",
+   "obs": ""
+  },
+  {
+   "id": 61,
+   "ordem": 61,
+   "servico": "S0502",
+   "tipo": "Consumível",
+   "insumo": "C002",
+   "coef": "0.709",
+   "obs": ""
+  },
+  {
+   "id": 62,
+   "ordem": 62,
+   "servico": "S0502",
+   "tipo": "Consumível",
+   "insumo": "C004",
+   "coef": "1.46",
+   "obs": ""
+  },
+  {
+   "id": 63,
+   "ordem": 63,
+   "servico": "S0502",
+   "tipo": "Consumível",
+   "insumo": "C005",
+   "coef": "1.09",
+   "obs": ""
+  },
+  {
+   "id": 64,
+   "ordem": 64,
+   "servico": "S0502",
+   "tipo": "Consumível",
+   "insumo": "C006",
+   "coef": "1.05",
+   "obs": ""
+  },
+  {
+   "id": 65,
+   "ordem": 65,
+   "servico": "S0502",
+   "tipo": "Consumível",
+   "insumo": "C007",
+   "coef": "0.158",
+   "obs": ""
+  },
+  {
+   "id": 66,
+   "ordem": 66,
+   "servico": "S0502",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "7.8",
+   "obs": ""
+  },
+  {
+   "id": 67,
+   "ordem": 67,
+   "servico": "S0503",
+   "tipo": "Material",
+   "insumo": "M009",
+   "coef": "34",
+   "obs": ""
+  },
+  {
+   "id": 68,
+   "ordem": 68,
+   "servico": "S0503",
+   "tipo": "Material",
+   "insumo": "M004",
+   "coef": "8",
+   "obs": ""
+  },
+  {
+   "id": 69,
+   "ordem": 69,
+   "servico": "S0503",
+   "tipo": "Mão de obra",
+   "insumo": "CAL",
+   "coef": "1.5",
+   "obs": ""
+  },
+  {
+   "id": 70,
+   "ordem": 70,
+   "servico": "S0503",
+   "tipo": "Mão de obra",
+   "insumo": "SOL",
+   "coef": "2.5",
+   "obs": ""
+  },
+  {
+   "id": 71,
+   "ordem": 71,
+   "servico": "S0503",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "1.5",
+   "obs": ""
+  },
+  {
+   "id": 72,
+   "ordem": 72,
+   "servico": "S0503",
+   "tipo": "Equipamento",
+   "insumo": "EQ01",
+   "coef": "2.5",
+   "obs": ""
+  },
+  {
+   "id": 73,
+   "ordem": 73,
+   "servico": "S0503",
+   "tipo": "Equipamento",
+   "insumo": "EQ10",
+   "coef": "1.5",
+   "obs": ""
+  },
+  {
+   "id": 74,
+   "ordem": 74,
+   "servico": "S0503",
+   "tipo": "Consumível",
+   "insumo": "C001",
+   "coef": "0.756",
+   "obs": ""
+  },
+  {
+   "id": 75,
+   "ordem": 75,
+   "servico": "S0503",
+   "tipo": "Consumível",
+   "insumo": "C002",
+   "coef": "0.34",
+   "obs": ""
+  },
+  {
+   "id": 76,
+   "ordem": 76,
+   "servico": "S0503",
+   "tipo": "Consumível",
+   "insumo": "C004",
+   "coef": "0.7",
+   "obs": ""
+  },
+  {
+   "id": 77,
+   "ordem": 77,
+   "servico": "S0503",
+   "tipo": "Consumível",
+   "insumo": "C005",
+   "coef": "0.53",
+   "obs": ""
+  },
+  {
+   "id": 78,
+   "ordem": 78,
+   "servico": "S0503",
+   "tipo": "Consumível",
+   "insumo": "C006",
+   "coef": "0.5",
+   "obs": ""
+  },
+  {
+   "id": 79,
+   "ordem": 79,
+   "servico": "S0503",
+   "tipo": "Consumível",
+   "insumo": "C007",
+   "coef": "0.076",
+   "obs": ""
+  },
+  {
+   "id": 80,
+   "ordem": 80,
+   "servico": "S0503",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "5.5",
+   "obs": ""
+  },
+  {
+   "id": 81,
+   "ordem": 81,
+   "servico": "S0601",
+   "tipo": "Material",
+   "insumo": "M001",
+   "coef": "380",
+   "obs": ""
+  },
+  {
+   "id": 82,
+   "ordem": 82,
+   "servico": "S0601",
+   "tipo": "Material",
+   "insumo": "M004",
+   "coef": "190",
+   "obs": ""
+  },
+  {
+   "id": 83,
+   "ordem": 83,
+   "servico": "S0601",
+   "tipo": "Material",
+   "insumo": "M006",
+   "coef": "80",
+   "obs": ""
+  },
+  {
+   "id": 84,
+   "ordem": 84,
+   "servico": "S0601",
+   "tipo": "Mão de obra",
+   "insumo": "CAL",
+   "coef": "56",
+   "obs": ""
+  },
+  {
+   "id": 85,
+   "ordem": 85,
+   "servico": "S0601",
+   "tipo": "Mão de obra",
+   "insumo": "SOL",
+   "coef": "110",
+   "obs": ""
+  },
+  {
+   "id": 86,
+   "ordem": 86,
+   "servico": "S0601",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "60",
+   "obs": ""
+  },
+  {
+   "id": 87,
+   "ordem": 87,
+   "servico": "S0601",
+   "tipo": "Equipamento",
+   "insumo": "EQ01",
+   "coef": "110",
+   "obs": ""
+  },
+  {
+   "id": 88,
+   "ordem": 88,
+   "servico": "S0601",
+   "tipo": "Equipamento",
+   "insumo": "EQ08",
+   "coef": "16",
+   "obs": ""
+  },
+  {
+   "id": 89,
+   "ordem": 89,
+   "servico": "S0601",
+   "tipo": "Equipamento",
+   "insumo": "EQ10",
+   "coef": "60",
+   "obs": ""
+  },
+  {
+   "id": 90,
+   "ordem": 90,
+   "servico": "S0601",
+   "tipo": "Consumível",
+   "insumo": "C001",
+   "coef": "11.7",
+   "obs": ""
+  },
+  {
+   "id": 91,
+   "ordem": 91,
+   "servico": "S0601",
+   "tipo": "Consumível",
+   "insumo": "C002",
+   "coef": "5.265",
+   "obs": ""
+  },
+  {
+   "id": 92,
+   "ordem": 92,
+   "servico": "S0601",
+   "tipo": "Consumível",
+   "insumo": "C004",
+   "coef": "10.83",
+   "obs": ""
+  },
+  {
+   "id": 93,
+   "ordem": 93,
+   "servico": "S0601",
+   "tipo": "Consumível",
+   "insumo": "C005",
+   "coef": "8.12",
+   "obs": ""
+  },
+  {
+   "id": 94,
+   "ordem": 94,
+   "servico": "S0601",
+   "tipo": "Consumível",
+   "insumo": "C006",
+   "coef": "7.8",
+   "obs": ""
+  },
+  {
+   "id": 95,
+   "ordem": 95,
+   "servico": "S0601",
+   "tipo": "Consumível",
+   "insumo": "C007",
+   "coef": "1.17",
+   "obs": ""
+  },
+  {
+   "id": 96,
+   "ordem": 96,
+   "servico": "S0601",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "226",
+   "obs": ""
+  },
+  {
+   "id": 97,
+   "ordem": 97,
+   "servico": "S0602",
+   "tipo": "Material",
+   "insumo": "M002",
+   "coef": "260",
+   "obs": ""
+  },
+  {
+   "id": 98,
+   "ordem": 98,
+   "servico": "S0602",
+   "tipo": "Material",
+   "insumo": "M003",
+   "coef": "220",
+   "obs": ""
+  },
+  {
+   "id": 99,
+   "ordem": 99,
+   "servico": "S0602",
+   "tipo": "Material",
+   "insumo": "M005",
+   "coef": "150",
+   "obs": ""
+  },
+  {
+   "id": 100,
+   "ordem": 100,
+   "servico": "S0602",
+   "tipo": "Mão de obra",
+   "insumo": "CAL",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 101,
+   "ordem": 101,
+   "servico": "S0602",
+   "tipo": "Mão de obra",
+   "insumo": "SOL",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 102,
+   "ordem": 102,
+   "servico": "S0602",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "50",
+   "obs": ""
+  },
+  {
+   "id": 103,
+   "ordem": 103,
+   "servico": "S0602",
+   "tipo": "Equipamento",
+   "insumo": "EQ01",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 104,
+   "ordem": 104,
+   "servico": "S0602",
+   "tipo": "Equipamento",
+   "insumo": "EQ10",
+   "coef": "50",
+   "obs": ""
+  },
+  {
+   "id": 105,
+   "ordem": 105,
+   "servico": "S0602",
+   "tipo": "Consumível",
+   "insumo": "C001",
+   "coef": "11.34",
+   "obs": ""
+  },
+  {
+   "id": 106,
+   "ordem": 106,
+   "servico": "S0602",
+   "tipo": "Consumível",
+   "insumo": "C002",
+   "coef": "5.103",
+   "obs": ""
+  },
+  {
+   "id": 107,
+   "ordem": 107,
+   "servico": "S0602",
+   "tipo": "Consumível",
+   "insumo": "C004",
+   "coef": "10.5",
+   "obs": ""
+  },
+  {
+   "id": 108,
+   "ordem": 108,
+   "servico": "S0602",
+   "tipo": "Consumível",
+   "insumo": "C005",
+   "coef": "7.88",
+   "obs": ""
+  },
+  {
+   "id": 109,
+   "ordem": 109,
+   "servico": "S0602",
+   "tipo": "Consumível",
+   "insumo": "C006",
+   "coef": "7.56",
+   "obs": ""
+  },
+  {
+   "id": 110,
+   "ordem": 110,
+   "servico": "S0602",
+   "tipo": "Consumível",
+   "insumo": "C007",
+   "coef": "1.134",
+   "obs": ""
+  },
+  {
+   "id": 111,
+   "ordem": 111,
+   "servico": "S0602",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "114",
+   "obs": ""
+  },
+  {
+   "id": 112,
+   "ordem": 112,
+   "servico": "S0701",
+   "tipo": "Material",
+   "insumo": "M008",
+   "coef": "300",
+   "obs": ""
+  },
+  {
+   "id": 113,
+   "ordem": 113,
+   "servico": "S0701",
+   "tipo": "Material",
+   "insumo": "M004",
+   "coef": "160",
+   "obs": ""
+  },
+  {
+   "id": 114,
+   "ordem": 114,
+   "servico": "S0701",
+   "tipo": "Material",
+   "insumo": "M009",
+   "coef": "140",
+   "obs": ""
+  },
+  {
+   "id": 115,
+   "ordem": 115,
+   "servico": "S0701",
+   "tipo": "Material",
+   "insumo": "M005",
+   "coef": "110",
+   "obs": ""
+  },
+  {
+   "id": 116,
+   "ordem": 116,
+   "servico": "S0701",
+   "tipo": "Mão de obra",
+   "insumo": "CAL",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 117,
+   "ordem": 117,
+   "servico": "S0701",
+   "tipo": "Mão de obra",
+   "insumo": "SOL",
+   "coef": "48",
+   "obs": ""
+  },
+  {
+   "id": 118,
+   "ordem": 118,
+   "servico": "S0701",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 119,
+   "ordem": 119,
+   "servico": "S0701",
+   "tipo": "Equipamento",
+   "insumo": "EQ01",
+   "coef": "48",
+   "obs": ""
+  },
+  {
+   "id": 120,
+   "ordem": 120,
+   "servico": "S0701",
+   "tipo": "Equipamento",
+   "insumo": "EQ08",
+   "coef": "8",
+   "obs": ""
+  },
+  {
+   "id": 121,
+   "ordem": 121,
+   "servico": "S0701",
+   "tipo": "Equipamento",
+   "insumo": "EQ10",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 122,
+   "ordem": 122,
+   "servico": "S0701",
+   "tipo": "Consumível",
+   "insumo": "C001",
+   "coef": "12.78",
+   "obs": ""
+  },
+  {
+   "id": 123,
+   "ordem": 123,
+   "servico": "S0701",
+   "tipo": "Consumível",
+   "insumo": "C002",
+   "coef": "5.751",
+   "obs": ""
+  },
+  {
+   "id": 124,
+   "ordem": 124,
+   "servico": "S0701",
+   "tipo": "Consumível",
+   "insumo": "C004",
+   "coef": "11.83",
+   "obs": ""
+  },
+  {
+   "id": 125,
+   "ordem": 125,
+   "servico": "S0701",
+   "tipo": "Consumível",
+   "insumo": "C005",
+   "coef": "8.88",
+   "obs": ""
+  },
+  {
+   "id": 126,
+   "ordem": 126,
+   "servico": "S0701",
+   "tipo": "Consumível",
+   "insumo": "C006",
+   "coef": "8.52",
+   "obs": ""
+  },
+  {
+   "id": 127,
+   "ordem": 127,
+   "servico": "S0701",
+   "tipo": "Consumível",
+   "insumo": "C007",
+   "coef": "1.278",
+   "obs": ""
+  },
+  {
+   "id": 128,
+   "ordem": 128,
+   "servico": "S0701",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "112",
+   "obs": ""
+  },
+  {
+   "id": 129,
+   "ordem": 129,
+   "servico": "S0702",
+   "tipo": "Material",
+   "insumo": "M009",
+   "coef": "20",
+   "obs": ""
+  },
+  {
+   "id": 130,
+   "ordem": 130,
+   "servico": "S0702",
+   "tipo": "Material",
+   "insumo": "M005",
+   "coef": "10",
+   "obs": ""
+  },
+  {
+   "id": 131,
+   "ordem": 131,
+   "servico": "S0702",
+   "tipo": "Material",
+   "insumo": "M025",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 132,
+   "ordem": 132,
+   "servico": "S0702",
+   "tipo": "Mão de obra",
+   "insumo": "CAL",
+   "coef": "1.2",
+   "obs": ""
+  },
+  {
+   "id": 133,
+   "ordem": 133,
+   "servico": "S0702",
+   "tipo": "Mão de obra",
+   "insumo": "SOL",
+   "coef": "2.5",
+   "obs": ""
+  },
+  {
+   "id": 134,
+   "ordem": 134,
+   "servico": "S0702",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "1.5",
+   "obs": ""
+  },
+  {
+   "id": 135,
+   "ordem": 135,
+   "servico": "S0702",
+   "tipo": "Equipamento",
+   "insumo": "EQ01",
+   "coef": "2.5",
+   "obs": ""
+  },
+  {
+   "id": 136,
+   "ordem": 136,
+   "servico": "S0702",
+   "tipo": "Equipamento",
+   "insumo": "EQ10",
+   "coef": "1.5",
+   "obs": ""
+  },
+  {
+   "id": 137,
+   "ordem": 137,
+   "servico": "S0702",
+   "tipo": "Consumível",
+   "insumo": "C001",
+   "coef": "0.54",
+   "obs": ""
+  },
+  {
+   "id": 138,
+   "ordem": 138,
+   "servico": "S0702",
+   "tipo": "Consumível",
+   "insumo": "C002",
+   "coef": "0.243",
+   "obs": ""
+  },
+  {
+   "id": 139,
+   "ordem": 139,
+   "servico": "S0702",
+   "tipo": "Consumível",
+   "insumo": "C004",
+   "coef": "0.5",
+   "obs": ""
+  },
+  {
+   "id": 140,
+   "ordem": 140,
+   "servico": "S0702",
+   "tipo": "Consumível",
+   "insumo": "C005",
+   "coef": "0.38",
+   "obs": ""
+  },
+  {
+   "id": 141,
+   "ordem": 141,
+   "servico": "S0702",
+   "tipo": "Consumível",
+   "insumo": "C006",
+   "coef": "0.36",
+   "obs": ""
+  },
+  {
+   "id": 142,
+   "ordem": 142,
+   "servico": "S0702",
+   "tipo": "Consumível",
+   "insumo": "C007",
+   "coef": "0.054",
+   "obs": ""
+  },
+  {
+   "id": 143,
+   "ordem": 143,
+   "servico": "S0702",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "5.2",
+   "obs": ""
+  },
+  {
+   "id": 144,
+   "ordem": 144,
+   "servico": "S0801",
+   "tipo": "Mão de obra",
+   "insumo": "QUA",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 145,
+   "ordem": 145,
+   "servico": "S0801",
+   "tipo": "Mão de obra",
+   "insumo": "ENG",
+   "coef": "6",
+   "obs": ""
+  },
+  {
+   "id": 146,
+   "ordem": 146,
+   "servico": "S0801",
+   "tipo": "Terceiro",
+   "insumo": "T005",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 147,
+   "ordem": 147,
+   "servico": "S0801",
+   "tipo": "Consumível",
+   "insumo": "C012",
+   "coef": "2",
+   "obs": ""
+  },
+  {
+   "id": 148,
+   "ordem": 148,
+   "servico": "S0901",
+   "tipo": "Terceiro",
+   "insumo": "T006",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 149,
+   "ordem": 149,
+   "servico": "S0902",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "12",
+   "obs": ""
+  },
+  {
+   "id": 150,
+   "ordem": 150,
+   "servico": "S0902",
+   "tipo": "Mão de obra",
+   "insumo": "QUA",
+   "coef": "4",
+   "obs": ""
+  },
+  {
+   "id": 151,
+   "ordem": 151,
+   "servico": "S0902",
+   "tipo": "Terceiro",
+   "insumo": "T008",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 152,
+   "ordem": 152,
+   "servico": "S0902",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "12",
+   "obs": ""
+  },
+  {
+   "id": 153,
+   "ordem": 153,
+   "servico": "S0903",
+   "tipo": "Terceiro",
+   "insumo": "T007",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 154,
+   "ordem": 154,
+   "servico": "S0903",
+   "tipo": "Consumível",
+   "insumo": "C013",
+   "coef": "0.182",
+   "obs": "1 demão ÷ 5,5 m²/L"
+  },
+  {
+   "id": 155,
+   "ordem": 155,
+   "servico": "S0903",
+   "tipo": "Consumível",
+   "insumo": "C014",
+   "coef": "0.25",
+   "obs": "2 demãos ÷ 8 m²/L"
+  },
+  {
+   "id": 156,
+   "ordem": 156,
+   "servico": "S0903",
+   "tipo": "Consumível",
+   "insumo": "C015",
+   "coef": "0.086",
+   "obs": "20% do volume de tinta"
+  },
+  {
+   "id": 157,
+   "ordem": 157,
+   "servico": "S0903",
+   "tipo": "Consumível",
+   "insumo": "C016",
+   "coef": "0.0137",
+   "obs": ""
+  },
+  {
+   "id": 158,
+   "ordem": 158,
+   "servico": "S0903",
+   "tipo": "Mão de obra",
+   "insumo": "PIN",
+   "coef": "0.767",
+   "obs": ""
+  },
+  {
+   "id": 159,
+   "ordem": 159,
+   "servico": "S0903",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "0.438",
+   "obs": ""
+  },
+  {
+   "id": 160,
+   "ordem": 160,
+   "servico": "S0903",
+   "tipo": "Equipamento",
+   "insumo": "EQ09",
+   "coef": "0.767",
+   "obs": ""
+  },
+  {
+   "id": 161,
+   "ordem": 161,
+   "servico": "S0903",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "1.205",
+   "obs": ""
+  },
+  {
+   "id": 162,
+   "ordem": 162,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M026",
+   "coef": "2",
+   "obs": ""
+  },
+  {
+   "id": 163,
+   "ordem": 163,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M027",
+   "coef": "2",
+   "obs": ""
+  },
+  {
+   "id": 164,
+   "ordem": 164,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M028",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 165,
+   "ordem": 165,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M029",
+   "coef": "12",
+   "obs": ""
+  },
+  {
+   "id": 166,
+   "ordem": 166,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M030",
+   "coef": "3",
+   "obs": ""
+  },
+  {
+   "id": 167,
+   "ordem": 167,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M031",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 168,
+   "ordem": 168,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M032",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 169,
+   "ordem": 169,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M033",
+   "coef": "2",
+   "obs": ""
+  },
+  {
+   "id": 170,
+   "ordem": 170,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M034",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 171,
+   "ordem": 171,
+   "servico": "S1001",
+   "tipo": "Material",
+   "insumo": "M024",
+   "coef": "2",
+   "obs": ""
+  },
+  {
+   "id": 172,
+   "ordem": 172,
+   "servico": "S1001",
+   "tipo": "Mão de obra",
+   "insumo": "MON",
+   "coef": "72",
+   "obs": ""
+  },
+  {
+   "id": 173,
+   "ordem": 173,
+   "servico": "S1001",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 174,
+   "ordem": 174,
+   "servico": "S1001",
+   "tipo": "Mão de obra",
+   "insumo": "ENG",
+   "coef": "6",
+   "obs": ""
+  },
+  {
+   "id": 175,
+   "ordem": 175,
+   "servico": "S1001",
+   "tipo": "Equipamento",
+   "insumo": "EQ08",
+   "coef": "16",
+   "obs": ""
+  },
+  {
+   "id": 176,
+   "ordem": 176,
+   "servico": "S1001",
+   "tipo": "Consumível",
+   "insumo": "C017",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 177,
+   "ordem": 177,
+   "servico": "S1001",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "96",
+   "obs": ""
+  },
+  {
+   "id": 178,
+   "ordem": 178,
+   "servico": "S1002",
+   "tipo": "Material",
+   "insumo": "M020",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 179,
+   "ordem": 179,
+   "servico": "S1002",
+   "tipo": "Material",
+   "insumo": "M021",
+   "coef": "3",
+   "obs": ""
+  },
+  {
+   "id": 180,
+   "ordem": 180,
+   "servico": "S1002",
+   "tipo": "Mão de obra",
+   "insumo": "MON",
+   "coef": "0.6",
+   "obs": ""
+  },
+  {
+   "id": 181,
+   "ordem": 181,
+   "servico": "S1002",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "0.6",
+   "obs": ""
+  },
+  {
+   "id": 182,
+   "ordem": 182,
+   "servico": "S1002",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "1.2",
+   "obs": ""
+  },
+  {
+   "id": 183,
+   "ordem": 183,
+   "servico": "S1101",
+   "tipo": "Material",
+   "insumo": "M035",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 184,
+   "ordem": 184,
+   "servico": "S1101",
+   "tipo": "Material",
+   "insumo": "M036",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 185,
+   "ordem": 185,
+   "servico": "S1101",
+   "tipo": "Material",
+   "insumo": "M037",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 186,
+   "ordem": 186,
+   "servico": "S1101",
+   "tipo": "Mão de obra",
+   "insumo": "ELE",
+   "coef": "48",
+   "obs": ""
+  },
+  {
+   "id": 187,
+   "ordem": 187,
+   "servico": "S1101",
+   "tipo": "Mão de obra",
+   "insumo": "ENG",
+   "coef": "8",
+   "obs": ""
+  },
+  {
+   "id": 188,
+   "ordem": 188,
+   "servico": "S1101",
+   "tipo": "Consumível",
+   "insumo": "C018",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 189,
+   "ordem": 189,
+   "servico": "S1101",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "48",
+   "obs": ""
+  },
+  {
+   "id": 190,
+   "ordem": 190,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M038",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 191,
+   "ordem": 191,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M039",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 192,
+   "ordem": 192,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M041",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 193,
+   "ordem": 193,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M042",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 194,
+   "ordem": 194,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M043",
+   "coef": "4",
+   "obs": ""
+  },
+  {
+   "id": 195,
+   "ordem": 195,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M044",
+   "coef": "AlturaTorre+15",
+   "obs": "Altura do mastro + 15 m"
+  },
+  {
+   "id": 196,
+   "ordem": 196,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M045",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 197,
+   "ordem": 197,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M046",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 198,
+   "ordem": 198,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M047",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 199,
+   "ordem": 199,
+   "servico": "S1102",
+   "tipo": "Material",
+   "insumo": "M048",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 200,
+   "ordem": 200,
+   "servico": "S1102",
+   "tipo": "Mão de obra",
+   "insumo": "ELE",
+   "coef": "48",
+   "obs": ""
+  },
+  {
+   "id": 201,
+   "ordem": 201,
+   "servico": "S1102",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "16",
+   "obs": ""
+  },
+  {
+   "id": 202,
+   "ordem": 202,
+   "servico": "S1102",
+   "tipo": "Consumível",
+   "insumo": "C018",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 203,
+   "ordem": 203,
+   "servico": "S1102",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "64",
+   "obs": ""
+  },
+  {
+   "id": 204,
+   "ordem": 204,
+   "servico": "S1103",
+   "tipo": "Material",
+   "insumo": "M040",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 205,
+   "ordem": 205,
+   "servico": "S1201",
+   "tipo": "Mão de obra",
+   "insumo": "MON",
+   "coef": "40",
+   "obs": ""
+  },
+  {
+   "id": 206,
+   "ordem": 206,
+   "servico": "S1201",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "32",
+   "obs": ""
+  },
+  {
+   "id": 207,
+   "ordem": 207,
+   "servico": "S1201",
+   "tipo": "Mão de obra",
+   "insumo": "ENG",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 208,
+   "ordem": 208,
+   "servico": "S1201",
+   "tipo": "Mão de obra",
+   "insumo": "ELE",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 209,
+   "ordem": 209,
+   "servico": "S1201",
+   "tipo": "Mão de obra",
+   "insumo": "QUA",
+   "coef": "8",
+   "obs": ""
+  },
+  {
+   "id": 210,
+   "ordem": 210,
+   "servico": "S1201",
+   "tipo": "Equipamento",
+   "insumo": "EQ12",
+   "coef": "6",
+   "obs": ""
+  },
+  {
+   "id": 211,
+   "ordem": 211,
+   "servico": "S1201",
+   "tipo": "Equipamento",
+   "insumo": "EQ08",
+   "coef": "8",
+   "obs": ""
+  },
+  {
+   "id": 212,
+   "ordem": 212,
+   "servico": "S1201",
+   "tipo": "Terceiro",
+   "insumo": "T009",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 213,
+   "ordem": 213,
+   "servico": "S1201",
+   "tipo": "Terceiro",
+   "insumo": "T010",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 214,
+   "ordem": 214,
+   "servico": "S1201",
+   "tipo": "Consumível",
+   "insumo": "C019",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 215,
+   "ordem": 215,
+   "servico": "S1201",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "96",
+   "obs": ""
+  },
+  {
+   "id": 216,
+   "ordem": 216,
+   "servico": "S1301",
+   "tipo": "Mão de obra",
+   "insumo": "ENG",
+   "coef": "32",
+   "obs": ""
+  },
+  {
+   "id": 217,
+   "ordem": 217,
+   "servico": "S1301",
+   "tipo": "Mão de obra",
+   "insumo": "PRJ",
+   "coef": "16",
+   "obs": ""
+  },
+  {
+   "id": 218,
+   "ordem": 218,
+   "servico": "S1301",
+   "tipo": "Equipamento",
+   "insumo": "EQ11",
+   "coef": "16",
+   "obs": ""
+  },
+  {
+   "id": 219,
+   "ordem": 219,
+   "servico": "S1301",
+   "tipo": "Terceiro",
+   "insumo": "T011",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 220,
+   "ordem": 220,
+   "servico": "S1301",
+   "tipo": "Terceiro",
+   "insumo": "T012",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 221,
+   "ordem": 221,
+   "servico": "S1301",
+   "tipo": "Material",
+   "insumo": "M049",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 222,
+   "ordem": 222,
+   "servico": "S1401",
+   "tipo": "Mão de obra",
+   "insumo": "MON",
+   "coef": "12",
+   "obs": ""
+  },
+  {
+   "id": 223,
+   "ordem": 223,
+   "servico": "S1401",
+   "tipo": "Mão de obra",
+   "insumo": "AJU",
+   "coef": "24",
+   "obs": ""
+  },
+  {
+   "id": 224,
+   "ordem": 224,
+   "servico": "S1401",
+   "tipo": "Mão de obra",
+   "insumo": "PCP",
+   "coef": "4",
+   "obs": ""
+  },
+  {
+   "id": 225,
+   "ordem": 225,
+   "servico": "S1401",
+   "tipo": "Equipamento",
+   "insumo": "EQ12",
+   "coef": "3",
+   "obs": ""
+  },
+  {
+   "id": 226,
+   "ordem": 226,
+   "servico": "S1401",
+   "tipo": "Material",
+   "insumo": "M022",
+   "coef": "4*N_Torre",
+   "obs": "4 jogos por elemento"
+  },
+  {
+   "id": 227,
+   "ordem": 227,
+   "servico": "S1401",
+   "tipo": "Material",
+   "insumo": "M023",
+   "coef": "4*N_Ancor",
+   "obs": ""
+  },
+  {
+   "id": 228,
+   "ordem": 228,
+   "servico": "S1401",
+   "tipo": "Consumível",
+   "insumo": "C020",
+   "coef": "1",
+   "obs": ""
+  },
+  {
+   "id": 229,
+   "ordem": 229,
+   "servico": "S1401",
+   "tipo": "Consumível",
+   "insumo": "C021",
+   "coef": "36",
+   "obs": ""
+  }
+ ],
+ "materiais": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "M001",
+   "descricao": "Tubo retangular 100x50x3,0 / 80x80x3,0",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "ASTM A500",
+   "peso_unit": 1.0,
+   "preco": 10.7,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "M002",
+   "descricao": "Perfil U dobrado / cantoneiras",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "ASTM A36",
+   "peso_unit": 1.0,
+   "preco": 9.8,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "M003",
+   "descricao": "Chapa xadrez 4,75 mm",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "",
+   "peso_unit": 1.0,
+   "preco": 11.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "M004",
+   "descricao": "Chapa grossa 12,5–25 mm",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "ASTM A36",
+   "peso_unit": 1.0,
+   "preco": 9.5,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "M005",
+   "descricao": "Chapa expandida / tela pesada",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "",
+   "peso_unit": 1.0,
+   "preco": 13.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "M006",
+   "descricao": "Chapa fina 2,0 mm",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "",
+   "peso_unit": 1.0,
+   "preco": 9.5,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "M007",
+   "descricao": "Tubo Ø76,2 x 4,75 mm com costura (mastro)",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "ASTM A500 gr. B",
+   "peso_unit": 1.0,
+   "preco": 10.4,
+   "lead": 5,
+   "critico": false,
+   "obs": "Só com costura se a verificação de fadiga aprovar.",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "M008",
+   "descricao": "Perfil U/W 150 (chassi da base)",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "",
+   "peso_unit": 1.0,
+   "preco": 9.8,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "M009",
+   "descricao": "Tubo quadrado 50x50x2,0 / 40x40x1,5",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "",
+   "peso_unit": 1.0,
+   "preco": 10.7,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "M010",
+   "descricao": "Barra redonda SAE 1045/4140",
+   "un": "kg",
+   "categoria": "Aço",
+   "especificacao": "",
+   "peso_unit": 1.0,
+   "preco": 12.6,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "codigo": "M011",
+   "descricao": "Perfis e chapas do gabarito de soldagem",
+   "un": "kg",
+   "categoria": "Ferramental",
+   "especificacao": "",
+   "peso_unit": 1.0,
+   "preco": 9.8,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "codigo": "M020",
+   "descricao": "Cremalheira módulo 8, 1.508 mm, temperada",
+   "un": "un",
+   "categoria": "Comprado",
+   "especificacao": "Importada em lote",
+   "peso_unit": 24.0,
+   "preco": 820.0,
+   "lead": 25,
+   "critico": true,
+   "obs": "Inspecionar dureza e passo.",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 13,
+   "ordem": 13,
+   "codigo": "M021",
+   "descricao": "Parafuso M16 cl. 10.9 + porca (cremalheira)",
+   "un": "un",
+   "categoria": "Fixação",
+   "especificacao": "Zincado",
+   "peso_unit": 0.15,
+   "preco": 9.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 14,
+   "ordem": 14,
+   "codigo": "M022",
+   "descricao": "Jogo de parafusos de união do mastro M24 cl. 8.8",
+   "un": "jg",
+   "categoria": "Fixação",
+   "especificacao": "",
+   "peso_unit": 0.6,
+   "preco": 38.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 15,
+   "ordem": 15,
+   "codigo": "M023",
+   "descricao": "Chumbador Ø3/4\" (parabolt)",
+   "un": "un",
+   "categoria": "Fixação",
+   "especificacao": "",
+   "peso_unit": 0.4,
+   "preco": 28.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 16,
+   "ordem": 16,
+   "codigo": "M024",
+   "descricao": "Amortecedor de fim de curso (mola/PU)",
+   "un": "un",
+   "categoria": "Comprado",
+   "especificacao": "p/ 2.000 kg",
+   "peso_unit": 12.0,
+   "preco": 950.0,
+   "lead": 15,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 17,
+   "ordem": 17,
+   "codigo": "M025",
+   "descricao": "Fechadura eletromecânica de pavimento + dobradiças",
+   "un": "jg",
+   "categoria": "Elétrico",
+   "especificacao": "Ruptura positiva",
+   "peso_unit": 2.0,
+   "preco": 380.0,
+   "lead": 15,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 18,
+   "ordem": 18,
+   "codigo": "M026",
+   "descricao": "Motofreio + redutor 7,5 kW",
+   "un": "un",
+   "categoria": "Comprado",
+   "especificacao": "Motor WEG c/ freio + redutor nacional",
+   "peso_unit": 95.0,
+   "preco": 13500.0,
+   "lead": 30,
+   "critico": true,
+   "obs": "Torque e freio conforme memorial.",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 19,
+   "ordem": 19,
+   "codigo": "M027",
+   "descricao": "Pinhão de acionamento m8 Z15",
+   "un": "un",
+   "categoria": "Comprado",
+   "especificacao": "SAE 8620 cementado",
+   "peso_unit": 6.0,
+   "preco": 1400.0,
+   "lead": 20,
+   "critico": true,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 20,
+   "ordem": 20,
+   "codigo": "M028",
+   "descricao": "Freio de segurança progressivo (paraquedas)",
+   "un": "un",
+   "categoria": "Comprado",
+   "especificacao": "Tipo SAJ40-1.2 certificado",
+   "peso_unit": 45.0,
+   "preco": 12500.0,
+   "lead": 40,
+   "critico": true,
+   "obs": "Só com certificado de ensaio de tipo.",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 21,
+   "ordem": 21,
+   "codigo": "M029",
+   "descricao": "Rolete-guia do mastro",
+   "un": "un",
+   "categoria": "Comprado",
+   "especificacao": "Corpo usinado + rolamento",
+   "peso_unit": 2.5,
+   "preco": 260.0,
+   "lead": 15,
+   "critico": true,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 22,
+   "ordem": 22,
+   "codigo": "M030",
+   "descricao": "Rolete de contrapressão",
+   "un": "un",
+   "categoria": "Comprado",
+   "especificacao": "Corpo usinado + rolamento",
+   "peso_unit": 3.0,
+   "preco": 290.0,
+   "lead": 15,
+   "critico": true,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 23,
+   "ordem": 23,
+   "codigo": "M031",
+   "descricao": "Rolamentos, buchas e retentores",
+   "un": "vb",
+   "categoria": "Comprado",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 1200.0,
+   "lead": 10,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 24,
+   "ordem": 24,
+   "codigo": "M032",
+   "descricao": "Parafusaria estrutural (cabine e base)",
+   "un": "vb",
+   "categoria": "Fixação",
+   "especificacao": "Cl. 8.8 zincada",
+   "peso_unit": 0.0,
+   "preco": 1800.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 25,
+   "ordem": 25,
+   "codigo": "M033",
+   "descricao": "Ferragens de portas (roldanas, trilhos, molas, travas)",
+   "un": "jg",
+   "categoria": "Comprado",
+   "especificacao": "",
+   "peso_unit": 8.0,
+   "preco": 1100.0,
+   "lead": 10,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 26,
+   "ordem": 26,
+   "codigo": "M034",
+   "descricao": "Óleo dos redutores e graxa da cremalheira",
+   "un": "vb",
+   "categoria": "Comprado",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 650.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 27,
+   "ordem": 27,
+   "codigo": "M035",
+   "descricao": "Inversor 18,5 kW 380 V com SoftPLC",
+   "un": "un",
+   "categoria": "Elétrico",
+   "especificacao": "WEG CFW11 ou equiv.",
+   "peso_unit": 0.0,
+   "preco": 12000.0,
+   "lead": 10,
+   "critico": true,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 28,
+   "ordem": 28,
+   "codigo": "M036",
+   "descricao": "Resistor de frenagem",
+   "un": "un",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 1800.0,
+   "lead": 10,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 29,
+   "ordem": 29,
+   "codigo": "M037",
+   "descricao": "Painel IP54 completo (contatoras, relé de segurança, bornes)",
+   "un": "vb",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 6800.0,
+   "lead": 10,
+   "critico": true,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 30,
+   "ordem": 30,
+   "codigo": "M038",
+   "descricao": "Botoeira de cabine + emergência",
+   "un": "un",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 1400.0,
+   "lead": 10,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 31,
+   "ordem": 31,
+   "codigo": "M039",
+   "descricao": "Receptor de chamada sem fio",
+   "un": "un",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 1200.0,
+   "lead": 10,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 32,
+   "ordem": 32,
+   "codigo": "M040",
+   "descricao": "Botoeira de pavimento sem fio",
+   "un": "un",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 280.0,
+   "lead": 10,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 33,
+   "ordem": 33,
+   "codigo": "M041",
+   "descricao": "Limitador de carga (célula + indicador)",
+   "un": "un",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 3900.0,
+   "lead": 15,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 34,
+   "ordem": 34,
+   "codigo": "M042",
+   "descricao": "Fins de curso (subida, descida, final) e rampa",
+   "un": "jg",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 2400.0,
+   "lead": 10,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 35,
+   "ordem": 35,
+   "codigo": "M043",
+   "descricao": "Chave de segurança de porta",
+   "un": "un",
+   "categoria": "Elétrico",
+   "especificacao": "Ruptura positiva",
+   "peso_unit": 0.0,
+   "preco": 520.0,
+   "lead": 10,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 36,
+   "ordem": 36,
+   "codigo": "M044",
+   "descricao": "Cabo flexível PP 4x10 mm²",
+   "un": "m",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.5,
+   "preco": 62.0,
+   "lead": 7,
+   "critico": false,
+   "obs": "Verificar queda de tensão.",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 37,
+   "ordem": 37,
+   "codigo": "M045",
+   "descricao": "Cesto recolhedor / guia de cabo",
+   "un": "un",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 1600.0,
+   "lead": 10,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 38,
+   "ordem": 38,
+   "codigo": "M046",
+   "descricao": "Cabos de comando, eletrocalhas, prensa-cabos",
+   "un": "vb",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 1900.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 39,
+   "ordem": 39,
+   "codigo": "M047",
+   "descricao": "Iluminação, sirene e interfone",
+   "un": "jg",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 900.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 40,
+   "ordem": 40,
+   "codigo": "M048",
+   "descricao": "Quadro de alimentação na base (disjuntor + DR)",
+   "un": "un",
+   "categoria": "Elétrico",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 1700.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  },
+  {
+   "id": 41,
+   "ordem": 41,
+   "codigo": "M049",
+   "descricao": "Plaqueta inox e adesivos de segurança",
+   "un": "jg",
+   "categoria": "Outros",
+   "especificacao": "",
+   "peso_unit": 0.0,
+   "preco": 650.0,
+   "lead": 5,
+   "critico": false,
+   "obs": "",
+   "pedido_em": null,
+   "recebido": false,
+   "recebido_em": null
+  }
+ ],
+ "consumiveis": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "C001",
+   "descricao": "Arame MIG ER70S-6 Ø1,0 mm",
+   "un": "kg",
+   "preco": 21.5,
+   "obs": "Rolo 15 kg."
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "C002",
+   "descricao": "Gás de proteção C25 (Ar + 25% CO2)",
+   "un": "m³",
+   "preco": 38.0,
+   "obs": "Recarga 10 m³ ≈ R$ 380."
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "C003",
+   "descricao": "Disco de corte 7\"",
+   "un": "un",
+   "preco": 9.5,
+   "obs": ""
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "C004",
+   "descricao": "Disco de desbaste 7\"",
+   "un": "un",
+   "preco": 14.0,
+   "obs": ""
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "C005",
+   "descricao": "Disco flap",
+   "un": "un",
+   "preco": 12.0,
+   "obs": ""
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "C006",
+   "descricao": "Bico de contato / bocal",
+   "un": "un",
+   "preco": 6.0,
+   "obs": ""
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "C007",
+   "descricao": "Spray antirrespingo",
+   "un": "un",
+   "preco": 28.0,
+   "obs": ""
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "C008",
+   "descricao": "Lâmina de serra fita bimetálica",
+   "un": "un",
+   "preco": 210.0,
+   "obs": ""
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "C009",
+   "descricao": "Consumíveis de plasma (bico + eletrodo)",
+   "un": "jg",
+   "preco": 65.0,
+   "obs": ""
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "C010",
+   "descricao": "Brocas HSS e coroas",
+   "un": "vb",
+   "preco": 450.0,
+   "obs": ""
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "codigo": "C011",
+   "descricao": "Insertos de metal duro e fluido de corte",
+   "un": "vb",
+   "preco": 650.0,
+   "obs": ""
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "codigo": "C012",
+   "descricao": "Kit líquido penetrante",
+   "un": "kit",
+   "preco": 160.0,
+   "obs": ""
+  },
+  {
+   "id": 13,
+   "ordem": 13,
+   "codigo": "C013",
+   "descricao": "Primer epóxi",
+   "un": "L",
+   "preco": 98.0,
+   "obs": ""
+  },
+  {
+   "id": 14,
+   "ordem": 14,
+   "codigo": "C014",
+   "descricao": "Esmalte poliuretano",
+   "un": "L",
+   "preco": 115.0,
+   "obs": ""
+  },
+  {
+   "id": 15,
+   "ordem": 15,
+   "codigo": "C015",
+   "descricao": "Diluente epóxi/PU",
+   "un": "L",
+   "preco": 38.0,
+   "obs": ""
+  },
+  {
+   "id": 16,
+   "ordem": 16,
+   "codigo": "C016",
+   "descricao": "Lixas, fita crepe, estopa",
+   "un": "vb",
+   "preco": 350.0,
+   "obs": ""
+  },
+  {
+   "id": 17,
+   "ordem": 17,
+   "codigo": "C017",
+   "descricao": "Trava-rosca, graxa de montagem, abraçadeiras",
+   "un": "vb",
+   "preco": 420.0,
+   "obs": ""
+  },
+  {
+   "id": 18,
+   "ordem": 18,
+   "codigo": "C018",
+   "descricao": "Terminais, anilhas, canaletas, fita",
+   "un": "vb",
+   "preco": 450.0,
+   "obs": ""
+  },
+  {
+   "id": 19,
+   "ordem": 19,
+   "codigo": "C019",
+   "descricao": "Lacres, etiquetas e material de teste",
+   "un": "vb",
+   "preco": 300.0,
+   "obs": ""
+  },
+  {
+   "id": 20,
+   "ordem": 20,
+   "codigo": "C020",
+   "descricao": "Embalagem: madeira, filme stretch, cintas",
+   "un": "vb",
+   "preco": 1400.0,
+   "obs": ""
+  },
+  {
+   "id": 21,
+   "ordem": 21,
+   "codigo": "C021",
+   "descricao": "EPI e uniforme (por hora trabalhada)",
+   "un": "HH",
+   "preco": 1.8,
+   "obs": "Luvas, filtros, protetores."
+  }
+ ],
+ "mao_obra": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "ENG",
+   "funcao": "Engenheiro mecânico (RT)",
+   "regime": "PJ",
+   "valor": 150.0,
+   "obs": "Sua hora técnica."
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "PRJ",
+   "funcao": "Projetista mecânico CAD/3D",
+   "regime": "PJ",
+   "valor": 65.0,
+   "obs": ""
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "PCP",
+   "funcao": "Comprador / programador de PCP",
+   "regime": "CLT",
+   "valor": 3400.0,
+   "obs": ""
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "CAL",
+   "funcao": "Caldeireiro / traçador",
+   "regime": "CLT",
+   "valor": 3500.0,
+   "obs": ""
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "SOL",
+   "funcao": "Soldador MIG/MAG qualificado",
+   "regime": "CLT",
+   "valor": 3300.0,
+   "obs": "Média JF ≈ R$ 3.033 (salario.com.br) + prêmio."
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "AJU",
+   "funcao": "Ajudante / meio-oficial",
+   "regime": "CLT",
+   "valor": 1950.0,
+   "obs": ""
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "USI",
+   "funcao": "Torneiro / fresador",
+   "regime": "CLT",
+   "valor": 3700.0,
+   "obs": ""
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "PIN",
+   "funcao": "Pintor industrial",
+   "regime": "CLT",
+   "valor": 2700.0,
+   "obs": ""
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "MON",
+   "funcao": "Montador mecânico",
+   "regime": "CLT",
+   "valor": 3200.0,
+   "obs": ""
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "ELE",
+   "funcao": "Eletricista industrial (NR-10)",
+   "regime": "CLT",
+   "valor": 3500.0,
+   "obs": ""
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "codigo": "QUA",
+   "funcao": "Inspetor de qualidade / soldagem",
+   "regime": "PJ",
+   "valor": 85.0,
+   "obs": ""
+  }
+ ],
+ "equipamentos": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "EQ01",
+   "nome": "Máquina de solda MIG/MAG 400 A",
+   "propriedade": "Própria",
+   "aquisicao": 18000.0,
+   "vida_h": 10000.0,
+   "residual": 0.1,
+   "kw": 12.0,
+   "fator": 0.6,
+   "manut": 0.3,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "EQ02",
+   "nome": "Serra fita para metais",
+   "propriedade": "Própria",
+   "aquisicao": 22000.0,
+   "vida_h": 15000.0,
+   "residual": 0.1,
+   "kw": 1.5,
+   "fator": 0.8,
+   "manut": 0.2,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "EQ03",
+   "nome": "Corte plasma manual 60 A",
+   "propriedade": "Própria",
+   "aquisicao": 9000.0,
+   "vida_h": 6000.0,
+   "residual": 0.1,
+   "kw": 9.0,
+   "fator": 0.6,
+   "manut": 0.3,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "EQ04",
+   "nome": "Furadeira de coluna",
+   "propriedade": "Própria",
+   "aquisicao": 7000.0,
+   "vida_h": 15000.0,
+   "residual": 0.1,
+   "kw": 1.1,
+   "fator": 0.7,
+   "manut": 0.15,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "EQ05",
+   "nome": "Dobradeira / prensa",
+   "propriedade": "Própria",
+   "aquisicao": 45000.0,
+   "vida_h": 20000.0,
+   "residual": 0.15,
+   "kw": 5.5,
+   "fator": 0.5,
+   "manut": 0.2,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "EQ06",
+   "nome": "Torno mecânico",
+   "propriedade": "Própria",
+   "aquisicao": 60000.0,
+   "vida_h": 25000.0,
+   "residual": 0.15,
+   "kw": 7.5,
+   "fator": 0.5,
+   "manut": 0.2,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "EQ07",
+   "nome": "Fresadora ferramenteira",
+   "propriedade": "Própria",
+   "aquisicao": 70000.0,
+   "vida_h": 25000.0,
+   "residual": 0.15,
+   "kw": 5.5,
+   "fator": 0.5,
+   "manut": 0.2,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "EQ08",
+   "nome": "Ponte rolante / talha 2 t",
+   "propriedade": "Própria",
+   "aquisicao": 35000.0,
+   "vida_h": 20000.0,
+   "residual": 0.15,
+   "kw": 3.7,
+   "fator": 0.3,
+   "manut": 0.15,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "EQ09",
+   "nome": "Compressor + pistola de pintura",
+   "propriedade": "Própria",
+   "aquisicao": 12000.0,
+   "vida_h": 12000.0,
+   "residual": 0.1,
+   "kw": 7.5,
+   "fator": 0.7,
+   "manut": 0.2,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "EQ10",
+   "nome": "Esmerilhadeiras e lixadeiras (conjunto)",
+   "propriedade": "Própria",
+   "aquisicao": 3000.0,
+   "vida_h": 3000.0,
+   "residual": 0.0,
+   "kw": 2.2,
+   "fator": 0.7,
+   "manut": 0.2,
+   "valor_hora": 0.0,
+   "obs": ""
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "codigo": "EQ11",
+   "nome": "Estação CAD + licenças",
+   "propriedade": "Locada",
+   "aquisicao": 0.0,
+   "vida_h": 0.0,
+   "residual": 0.0,
+   "kw": 0.0,
+   "fator": 0.0,
+   "manut": 0.0,
+   "valor_hora": 9.0,
+   "obs": "Assinatura + hardware rateado por hora."
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "codigo": "EQ12",
+   "nome": "Caminhão munck (locação com operador)",
+   "propriedade": "Locada",
+   "aquisicao": 0.0,
+   "vida_h": 0.0,
+   "residual": 0.0,
+   "kw": 0.0,
+   "fator": 0.0,
+   "manut": 0.0,
+   "valor_hora": 280.0,
+   "obs": ""
+  }
+ ],
+ "terceiros": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "T001",
+   "servico": "Frete de matéria-prima e componentes",
+   "un": "vb",
+   "preco": 2000.0,
+   "lead": 0,
+   "obs": "Compra consolidada CIF.",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "T002",
+   "servico": "Corte CNC de chapas grossas",
+   "un": "vb",
+   "preco": 1200.0,
+   "lead": 3,
+   "obs": "",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "T003",
+   "servico": "Usinagem CNC externa (placa de acionamento)",
+   "un": "vb",
+   "preco": 3000.0,
+   "lead": 7,
+   "obs": "",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "T004",
+   "servico": "Tratamento térmico de eixos",
+   "un": "vb",
+   "preco": 900.0,
+   "lead": 5,
+   "obs": "",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "T005",
+   "servico": "END (LP/PM) em soldas críticas + relatório N2",
+   "un": "vb",
+   "preco": 3200.0,
+   "lead": 2,
+   "obs": "",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "T006",
+   "servico": "Galvanização a fogo",
+   "un": "kg",
+   "preco": 4.9,
+   "lead": 7,
+   "obs": "Cobrada sobre o peso galvanizado.",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "T007",
+   "servico": "Jateamento abrasivo Sa 2½",
+   "un": "m²",
+   "preco": 42.0,
+   "lead": 2,
+   "obs": "",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "T008",
+   "servico": "Frete ida e volta da galvanização",
+   "un": "vb",
+   "preco": 1800.0,
+   "lead": 0,
+   "obs": "",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "T009",
+   "servico": "Locação de pesos de teste (125%)",
+   "un": "vb",
+   "preco": 1600.0,
+   "lead": 0,
+   "obs": "",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "T010",
+   "servico": "Aferição da célula de carga com certificado",
+   "un": "vb",
+   "preco": 850.0,
+   "lead": 3,
+   "obs": "",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "codigo": "T011",
+   "servico": "Taxa de ART de fabricação (CREA-MG)",
+   "un": "un",
+   "preco": 270.0,
+   "lead": 0,
+   "obs": "Confirmar tabela vigente.",
+   "contratado": false,
+   "contratado_em": null
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "codigo": "T012",
+   "servico": "Impressão do manual e data book",
+   "un": "vb",
+   "preco": 250.0,
+   "lead": 0,
+   "obs": "",
+   "contratado": false,
+   "contratado_em": null
+  }
+ ],
+ "ferramentas": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "F001",
+   "descricao": "Trena de aço 8 m",
+   "tipo": "Ferramenta manual",
+   "quantidade": 6,
+   "calibracao_ate": null,
+   "obs": ""
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "F002",
+   "descricao": "Esquadro de precisão e nível de bolha",
+   "tipo": "Ferramenta manual",
+   "quantidade": 3,
+   "calibracao_ate": null,
+   "obs": ""
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "F003",
+   "descricao": "Paquímetro digital 300 mm",
+   "tipo": "Instrumento de medição",
+   "quantidade": 2,
+   "calibracao_ate": "2027-03-31",
+   "obs": "Calibração vence em 31/03/2027"
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "F004",
+   "descricao": "Micrômetro externo 0–25 / 25–50 mm",
+   "tipo": "Instrumento de medição",
+   "quantidade": 1,
+   "calibracao_ate": "2027-12-31",
+   "obs": ""
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "F005",
+   "descricao": "Torquímetro 40–340 N·m",
+   "tipo": "Instrumento de medição",
+   "quantidade": 1,
+   "calibracao_ate": "2027-08-30",
+   "obs": ""
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "F006",
+   "descricao": "Medidor de espessura de camada (zinco/tinta)",
+   "tipo": "Instrumento de medição",
+   "quantidade": 1,
+   "calibracao_ate": "2027-06-30",
+   "obs": ""
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "F007",
+   "descricao": "Multímetro e alicate amperímetro CAT III",
+   "tipo": "Instrumento de medição",
+   "quantidade": 2,
+   "calibracao_ate": "2027-09-30",
+   "obs": ""
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "F008",
+   "descricao": "Megômetro 1 kV",
+   "tipo": "Instrumento de medição",
+   "quantidade": 1,
+   "calibracao_ate": "2027-09-30",
+   "obs": ""
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "F009",
+   "descricao": "Esmerilhadeira 7\" com proteção",
+   "tipo": "Ferramenta elétrica",
+   "quantidade": 4,
+   "calibracao_ate": null,
+   "obs": ""
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "F010",
+   "descricao": "Furadeira / parafusadeira",
+   "tipo": "Ferramenta elétrica",
+   "quantidade": 3,
+   "calibracao_ate": null,
+   "obs": ""
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "codigo": "F011",
+   "descricao": "Grampos sargento e de solda (jogo)",
+   "tipo": "Ferramenta manual",
+   "quantidade": 4,
+   "calibracao_ate": null,
+   "obs": ""
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "codigo": "F012",
+   "descricao": "Cintas de elevação 2 t + manilhas (jogo)",
+   "tipo": "Içamento",
+   "quantidade": 2,
+   "calibracao_ate": null,
+   "obs": "Inspecionar antes do uso"
+  },
+  {
+   "id": 13,
+   "ordem": 13,
+   "codigo": "F013",
+   "descricao": "Talha de corrente 2 t",
+   "tipo": "Içamento",
+   "quantidade": 1,
+   "calibracao_ate": null,
+   "obs": ""
+  },
+  {
+   "id": 14,
+   "ordem": 14,
+   "codigo": "F014",
+   "descricao": "Gabarito de soldagem do elemento de torre",
+   "tipo": "Dispositivo/gabarito",
+   "quantidade": 1,
+   "calibracao_ate": null,
+   "obs": "Fabricado em E05.01"
+  },
+  {
+   "id": 15,
+   "ordem": 15,
+   "codigo": "F015",
+   "descricao": "Kit de ferramentas isoladas 1000 V",
+   "tipo": "Ferramenta manual",
+   "quantidade": 2,
+   "calibracao_ate": null,
+   "obs": ""
+  },
+  {
+   "id": 16,
+   "ordem": 16,
+   "codigo": "F016",
+   "descricao": "Nível a laser / prumo",
+   "tipo": "Instrumento de medição",
+   "quantidade": 1,
+   "calibracao_ate": "2027-12-31",
+   "obs": ""
+  }
+ ],
+ "qualificacoes": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "Q01",
+   "descricao": "NR-12 — Segurança em máquinas e equipamentos",
+   "validade_meses": 24,
+   "obs": ""
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "Q02",
+   "descricao": "NR-10 — Segurança em eletricidade",
+   "validade_meses": 24,
+   "obs": ""
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "Q03",
+   "descricao": "NR-35 — Trabalho em altura",
+   "validade_meses": 24,
+   "obs": ""
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "Q04",
+   "descricao": "NR-11 — Operação de ponte rolante e talha",
+   "validade_meses": 12,
+   "obs": ""
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "Q05",
+   "descricao": "Soldador qualificado (AWS D1.1 / ASME IX)",
+   "validade_meses": 6,
+   "obs": "Manter a continuidade da qualificação"
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "Q06",
+   "descricao": "Inspetor de soldagem N1",
+   "validade_meses": 60,
+   "obs": ""
+  }
+ ],
+ "epis": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "EPI01",
+   "descricao": "Máscara de solda com filtro automático",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "EPI02",
+   "descricao": "Avental, mangote e luva de raspa",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "EPI03",
+   "descricao": "Protetor auricular tipo plug",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "EPI04",
+   "descricao": "Óculos de segurança incolor",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "EPI05",
+   "descricao": "Botina de segurança com biqueira",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "EPI06",
+   "descricao": "Capacete com jugular",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "EPI07",
+   "descricao": "Respirador semifacial com filtro para vapores orgânicos",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "EPI08",
+   "descricao": "Luva isolante classe 0 + luva de cobertura",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "EPI09",
+   "descricao": "Cinto paraquedista com talabarte duplo",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "EPI10",
+   "descricao": "Luva de vaqueta (montagem)",
+   "ca": "",
+   "obs": "Preencha o número do CA"
+  }
+ ],
+ "pessoas": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "codigo": "P01",
+   "nome": "Engenheiro responsável",
+   "funcao": "ENG",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "codigo": "P02",
+   "nome": "Projetista",
+   "funcao": "PRJ",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "codigo": "P03",
+   "nome": "Comprador / PCP",
+   "funcao": "PCP",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "codigo": "P04",
+   "nome": "Caldeireiro 1",
+   "funcao": "CAL",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "codigo": "P05",
+   "nome": "Soldador 1",
+   "funcao": "SOL",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "codigo": "P06",
+   "nome": "Soldador 2",
+   "funcao": "SOL",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "codigo": "P07",
+   "nome": "Ajudante 1",
+   "funcao": "AJU",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "codigo": "P08",
+   "nome": "Ajudante 2",
+   "funcao": "AJU",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "codigo": "P09",
+   "nome": "Torneiro",
+   "funcao": "USI",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "codigo": "P10",
+   "nome": "Pintor",
+   "funcao": "PIN",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "codigo": "P11",
+   "nome": "Montador 1",
+   "funcao": "MON",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "codigo": "P12",
+   "nome": "Montador 2",
+   "funcao": "MON",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 13,
+   "ordem": 13,
+   "codigo": "P13",
+   "nome": "Eletricista 1",
+   "funcao": "ELE",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 14,
+   "ordem": 14,
+   "codigo": "P14",
+   "nome": "Eletricista 2",
+   "funcao": "ELE",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  },
+  {
+   "id": 15,
+   "ordem": 15,
+   "codigo": "P15",
+   "nome": "Inspetor de solda",
+   "funcao": "QUA",
+   "contato": "",
+   "obs": "Renomeie com o nome real"
+  }
+ ],
+ "pessoa_qualificacoes": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "pessoa": "P01",
+   "qualificacao": "Q02",
+   "valido_ate": "2028-03-01",
+   "obs": ""
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "pessoa": "P01",
+   "qualificacao": "Q03",
+   "valido_ate": "2027-08-01",
+   "obs": ""
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "pessoa": "P01",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-06-01",
+   "obs": ""
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "pessoa": "P04",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-01-15",
+   "obs": ""
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "pessoa": "P04",
+   "qualificacao": "Q04",
+   "valido_ate": "2027-10-10",
+   "obs": ""
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "pessoa": "P05",
+   "qualificacao": "Q05",
+   "valido_ate": "2027-05-30",
+   "obs": ""
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "pessoa": "P05",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-01-15",
+   "obs": ""
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "pessoa": "P05",
+   "qualificacao": "Q04",
+   "valido_ate": "2027-10-10",
+   "obs": ""
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "pessoa": "P06",
+   "qualificacao": "Q05",
+   "valido_ate": "2027-02-15",
+   "obs": ""
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "pessoa": "P06",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-01-15",
+   "obs": ""
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "pessoa": "P07",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-01-15",
+   "obs": ""
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "pessoa": "P07",
+   "qualificacao": "Q03",
+   "valido_ate": "2027-12-01",
+   "obs": ""
+  },
+  {
+   "id": 13,
+   "ordem": 13,
+   "pessoa": "P08",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-01-15",
+   "obs": ""
+  },
+  {
+   "id": 14,
+   "ordem": 14,
+   "pessoa": "P09",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-01-15",
+   "obs": ""
+  },
+  {
+   "id": 15,
+   "ordem": 15,
+   "pessoa": "P10",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-01-15",
+   "obs": ""
+  },
+  {
+   "id": 16,
+   "ordem": 16,
+   "pessoa": "P11",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-01-15",
+   "obs": ""
+  },
+  {
+   "id": 17,
+   "ordem": 17,
+   "pessoa": "P11",
+   "qualificacao": "Q04",
+   "valido_ate": "2027-12-20",
+   "obs": ""
+  },
+  {
+   "id": 18,
+   "ordem": 18,
+   "pessoa": "P11",
+   "qualificacao": "Q03",
+   "valido_ate": "2027-09-01",
+   "obs": ""
+  },
+  {
+   "id": 19,
+   "ordem": 19,
+   "pessoa": "P12",
+   "qualificacao": "Q01",
+   "valido_ate": "2028-01-15",
+   "obs": ""
+  },
+  {
+   "id": 20,
+   "ordem": 20,
+   "pessoa": "P12",
+   "qualificacao": "Q03",
+   "valido_ate": "2027-04-15",
+   "obs": ""
+  },
+  {
+   "id": 21,
+   "ordem": 21,
+   "pessoa": "P13",
+   "qualificacao": "Q02",
+   "valido_ate": "2027-11-30",
+   "obs": ""
+  },
+  {
+   "id": 22,
+   "ordem": 22,
+   "pessoa": "P13",
+   "qualificacao": "Q03",
+   "valido_ate": "2027-11-30",
+   "obs": ""
+  },
+  {
+   "id": 23,
+   "ordem": 23,
+   "pessoa": "P14",
+   "qualificacao": "Q02",
+   "valido_ate": "2026-12-20",
+   "obs": ""
+  },
+  {
+   "id": 24,
+   "ordem": 24,
+   "pessoa": "P15",
+   "qualificacao": "Q06",
+   "valido_ate": "2029-06-30",
+   "obs": ""
+  }
+ ],
+ "requisitos": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "servico": "S0301",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "servico": "S0301",
+   "tipo": "Ferramenta",
+   "codigo": "F002",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "servico": "S0301",
+   "tipo": "Qualificação",
+   "codigo": "Q01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "servico": "S0301",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "servico": "S0301",
+   "tipo": "EPI",
+   "codigo": "EPI04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "servico": "S0301",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "servico": "S0301",
+   "tipo": "EPI",
+   "codigo": "EPI10",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "servico": "S0302",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "servico": "S0302",
+   "tipo": "Qualificação",
+   "codigo": "Q01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 10,
+   "ordem": 10,
+   "servico": "S0302",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 11,
+   "ordem": 11,
+   "servico": "S0302",
+   "tipo": "EPI",
+   "codigo": "EPI04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 12,
+   "ordem": 12,
+   "servico": "S0302",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 13,
+   "ordem": 13,
+   "servico": "S0302",
+   "tipo": "EPI",
+   "codigo": "EPI10",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 14,
+   "ordem": 14,
+   "servico": "S0303",
+   "tipo": "Ferramenta",
+   "codigo": "F010",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 15,
+   "ordem": 15,
+   "servico": "S0303",
+   "tipo": "Ferramenta",
+   "codigo": "F002",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 16,
+   "ordem": 16,
+   "servico": "S0303",
+   "tipo": "Qualificação",
+   "codigo": "Q01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 17,
+   "ordem": 17,
+   "servico": "S0303",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 18,
+   "ordem": 18,
+   "servico": "S0303",
+   "tipo": "EPI",
+   "codigo": "EPI04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 19,
+   "ordem": 19,
+   "servico": "S0303",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 20,
+   "ordem": 20,
+   "servico": "S0303",
+   "tipo": "EPI",
+   "codigo": "EPI10",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 21,
+   "ordem": 21,
+   "servico": "S0304",
+   "tipo": "Ferramenta",
+   "codigo": "F010",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 22,
+   "ordem": 22,
+   "servico": "S0304",
+   "tipo": "Ferramenta",
+   "codigo": "F003",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 23,
+   "ordem": 23,
+   "servico": "S0304",
+   "tipo": "Qualificação",
+   "codigo": "Q01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 24,
+   "ordem": 24,
+   "servico": "S0304",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 25,
+   "ordem": 25,
+   "servico": "S0304",
+   "tipo": "EPI",
+   "codigo": "EPI04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 26,
+   "ordem": 26,
+   "servico": "S0304",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 27,
+   "ordem": 27,
+   "servico": "S0401",
+   "tipo": "Ferramenta",
+   "codigo": "F003",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 28,
+   "ordem": 28,
+   "servico": "S0401",
+   "tipo": "Ferramenta",
+   "codigo": "F004",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 29,
+   "ordem": 29,
+   "servico": "S0401",
+   "tipo": "Qualificação",
+   "codigo": "Q01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 30,
+   "ordem": 30,
+   "servico": "S0401",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 31,
+   "ordem": 31,
+   "servico": "S0401",
+   "tipo": "EPI",
+   "codigo": "EPI04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 32,
+   "ordem": 32,
+   "servico": "S0401",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 33,
+   "ordem": 33,
+   "servico": "S0402",
+   "tipo": "Ferramenta",
+   "codigo": "F003",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 34,
+   "ordem": 34,
+   "servico": "S0402",
+   "tipo": "Ferramenta",
+   "codigo": "F004",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 35,
+   "ordem": 35,
+   "servico": "S0402",
+   "tipo": "Qualificação",
+   "codigo": "Q01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 36,
+   "ordem": 36,
+   "servico": "S0402",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 37,
+   "ordem": 37,
+   "servico": "S0402",
+   "tipo": "EPI",
+   "codigo": "EPI04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 38,
+   "ordem": 38,
+   "servico": "S0402",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 39,
+   "ordem": 39,
+   "servico": "S0501",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 40,
+   "ordem": 40,
+   "servico": "S0501",
+   "tipo": "Ferramenta",
+   "codigo": "F002",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 41,
+   "ordem": 41,
+   "servico": "S0501",
+   "tipo": "Ferramenta",
+   "codigo": "F003",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 42,
+   "ordem": 42,
+   "servico": "S0501",
+   "tipo": "Ferramenta",
+   "codigo": "F011",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 43,
+   "ordem": 43,
+   "servico": "S0501",
+   "tipo": "Qualificação",
+   "codigo": "Q05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 44,
+   "ordem": 44,
+   "servico": "S0501",
+   "tipo": "Qualificação",
+   "codigo": "Q04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 45,
+   "ordem": 45,
+   "servico": "S0501",
+   "tipo": "EPI",
+   "codigo": "EPI01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 46,
+   "ordem": 46,
+   "servico": "S0501",
+   "tipo": "EPI",
+   "codigo": "EPI02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 47,
+   "ordem": 47,
+   "servico": "S0501",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 48,
+   "ordem": 48,
+   "servico": "S0501",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 49,
+   "ordem": 49,
+   "servico": "S0502",
+   "tipo": "Ferramenta",
+   "codigo": "F014",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 50,
+   "ordem": 50,
+   "servico": "S0502",
+   "tipo": "Ferramenta",
+   "codigo": "F011",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 51,
+   "ordem": 51,
+   "servico": "S0502",
+   "tipo": "Ferramenta",
+   "codigo": "F009",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 52,
+   "ordem": 52,
+   "servico": "S0502",
+   "tipo": "Ferramenta",
+   "codigo": "F003",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 53,
+   "ordem": 53,
+   "servico": "S0502",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 54,
+   "ordem": 54,
+   "servico": "S0502",
+   "tipo": "Qualificação",
+   "codigo": "Q05",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 55,
+   "ordem": 55,
+   "servico": "S0502",
+   "tipo": "Qualificação",
+   "codigo": "Q04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 56,
+   "ordem": 56,
+   "servico": "S0502",
+   "tipo": "EPI",
+   "codigo": "EPI01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 57,
+   "ordem": 57,
+   "servico": "S0502",
+   "tipo": "EPI",
+   "codigo": "EPI02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 58,
+   "ordem": 58,
+   "servico": "S0502",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 59,
+   "ordem": 59,
+   "servico": "S0502",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 60,
+   "ordem": 60,
+   "servico": "S0503",
+   "tipo": "Ferramenta",
+   "codigo": "F011",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 61,
+   "ordem": 61,
+   "servico": "S0503",
+   "tipo": "Ferramenta",
+   "codigo": "F009",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 62,
+   "ordem": 62,
+   "servico": "S0503",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 63,
+   "ordem": 63,
+   "servico": "S0503",
+   "tipo": "Qualificação",
+   "codigo": "Q05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 64,
+   "ordem": 64,
+   "servico": "S0503",
+   "tipo": "EPI",
+   "codigo": "EPI01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 65,
+   "ordem": 65,
+   "servico": "S0503",
+   "tipo": "EPI",
+   "codigo": "EPI02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 66,
+   "ordem": 66,
+   "servico": "S0503",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 67,
+   "ordem": 67,
+   "servico": "S0503",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 68,
+   "ordem": 68,
+   "servico": "S0601",
+   "tipo": "Ferramenta",
+   "codigo": "F011",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 69,
+   "ordem": 69,
+   "servico": "S0601",
+   "tipo": "Ferramenta",
+   "codigo": "F009",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 70,
+   "ordem": 70,
+   "servico": "S0601",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 71,
+   "ordem": 71,
+   "servico": "S0601",
+   "tipo": "Ferramenta",
+   "codigo": "F002",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 72,
+   "ordem": 72,
+   "servico": "S0601",
+   "tipo": "Ferramenta",
+   "codigo": "F012",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 73,
+   "ordem": 73,
+   "servico": "S0601",
+   "tipo": "Qualificação",
+   "codigo": "Q05",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 74,
+   "ordem": 74,
+   "servico": "S0601",
+   "tipo": "Qualificação",
+   "codigo": "Q04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 75,
+   "ordem": 75,
+   "servico": "S0601",
+   "tipo": "EPI",
+   "codigo": "EPI01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 76,
+   "ordem": 76,
+   "servico": "S0601",
+   "tipo": "EPI",
+   "codigo": "EPI02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 77,
+   "ordem": 77,
+   "servico": "S0601",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 78,
+   "ordem": 78,
+   "servico": "S0601",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 79,
+   "ordem": 79,
+   "servico": "S0602",
+   "tipo": "Ferramenta",
+   "codigo": "F009",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 80,
+   "ordem": 80,
+   "servico": "S0602",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 81,
+   "ordem": 81,
+   "servico": "S0602",
+   "tipo": "Ferramenta",
+   "codigo": "F011",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 82,
+   "ordem": 82,
+   "servico": "S0602",
+   "tipo": "Qualificação",
+   "codigo": "Q05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 83,
+   "ordem": 83,
+   "servico": "S0602",
+   "tipo": "EPI",
+   "codigo": "EPI01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 84,
+   "ordem": 84,
+   "servico": "S0602",
+   "tipo": "EPI",
+   "codigo": "EPI02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 85,
+   "ordem": 85,
+   "servico": "S0602",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 86,
+   "ordem": 86,
+   "servico": "S0602",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 87,
+   "ordem": 87,
+   "servico": "S0701",
+   "tipo": "Ferramenta",
+   "codigo": "F009",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 88,
+   "ordem": 88,
+   "servico": "S0701",
+   "tipo": "Ferramenta",
+   "codigo": "F011",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 89,
+   "ordem": 89,
+   "servico": "S0701",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 90,
+   "ordem": 90,
+   "servico": "S0701",
+   "tipo": "Qualificação",
+   "codigo": "Q05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 91,
+   "ordem": 91,
+   "servico": "S0701",
+   "tipo": "Qualificação",
+   "codigo": "Q04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 92,
+   "ordem": 92,
+   "servico": "S0701",
+   "tipo": "EPI",
+   "codigo": "EPI01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 93,
+   "ordem": 93,
+   "servico": "S0701",
+   "tipo": "EPI",
+   "codigo": "EPI02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 94,
+   "ordem": 94,
+   "servico": "S0701",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 95,
+   "ordem": 95,
+   "servico": "S0701",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 96,
+   "ordem": 96,
+   "servico": "S0702",
+   "tipo": "Ferramenta",
+   "codigo": "F009",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 97,
+   "ordem": 97,
+   "servico": "S0702",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 98,
+   "ordem": 98,
+   "servico": "S0702",
+   "tipo": "Qualificação",
+   "codigo": "Q05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 99,
+   "ordem": 99,
+   "servico": "S0702",
+   "tipo": "EPI",
+   "codigo": "EPI01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 100,
+   "ordem": 100,
+   "servico": "S0702",
+   "tipo": "EPI",
+   "codigo": "EPI02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 101,
+   "ordem": 101,
+   "servico": "S0702",
+   "tipo": "EPI",
+   "codigo": "EPI03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 102,
+   "ordem": 102,
+   "servico": "S0702",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 103,
+   "ordem": 103,
+   "servico": "S0801",
+   "tipo": "Ferramenta",
+   "codigo": "F003",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 104,
+   "ordem": 104,
+   "servico": "S0801",
+   "tipo": "Ferramenta",
+   "codigo": "F001",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 105,
+   "ordem": 105,
+   "servico": "S0801",
+   "tipo": "Ferramenta",
+   "codigo": "F002",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 106,
+   "ordem": 106,
+   "servico": "S0801",
+   "tipo": "Qualificação",
+   "codigo": "Q06",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 107,
+   "ordem": 107,
+   "servico": "S0801",
+   "tipo": "EPI",
+   "codigo": "EPI04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 108,
+   "ordem": 108,
+   "servico": "S0801",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 109,
+   "ordem": 109,
+   "servico": "S0901",
+   "tipo": "Ferramenta",
+   "codigo": "F006",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 110,
+   "ordem": 110,
+   "servico": "S0902",
+   "tipo": "Ferramenta",
+   "codigo": "F012",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 111,
+   "ordem": 111,
+   "servico": "S0903",
+   "tipo": "Ferramenta",
+   "codigo": "F006",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 112,
+   "ordem": 112,
+   "servico": "S0903",
+   "tipo": "EPI",
+   "codigo": "EPI07",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 113,
+   "ordem": 113,
+   "servico": "S0903",
+   "tipo": "EPI",
+   "codigo": "EPI04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 114,
+   "ordem": 114,
+   "servico": "S0903",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 115,
+   "ordem": 115,
+   "servico": "S1001",
+   "tipo": "Ferramenta",
+   "codigo": "F005",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 116,
+   "ordem": 116,
+   "servico": "S1001",
+   "tipo": "Ferramenta",
+   "codigo": "F012",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 117,
+   "ordem": 117,
+   "servico": "S1001",
+   "tipo": "Ferramenta",
+   "codigo": "F013",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 118,
+   "ordem": 118,
+   "servico": "S1001",
+   "tipo": "Ferramenta",
+   "codigo": "F003",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 119,
+   "ordem": 119,
+   "servico": "S1001",
+   "tipo": "Ferramenta",
+   "codigo": "F016",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 120,
+   "ordem": 120,
+   "servico": "S1001",
+   "tipo": "Qualificação",
+   "codigo": "Q04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 121,
+   "ordem": 121,
+   "servico": "S1001",
+   "tipo": "Qualificação",
+   "codigo": "Q01",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 122,
+   "ordem": 122,
+   "servico": "S1001",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 123,
+   "ordem": 123,
+   "servico": "S1001",
+   "tipo": "EPI",
+   "codigo": "EPI06",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 124,
+   "ordem": 124,
+   "servico": "S1001",
+   "tipo": "EPI",
+   "codigo": "EPI10",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 125,
+   "ordem": 125,
+   "servico": "S1002",
+   "tipo": "Ferramenta",
+   "codigo": "F005",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 126,
+   "ordem": 126,
+   "servico": "S1002",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 127,
+   "ordem": 127,
+   "servico": "S1002",
+   "tipo": "EPI",
+   "codigo": "EPI10",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 128,
+   "ordem": 128,
+   "servico": "S1101",
+   "tipo": "Ferramenta",
+   "codigo": "F007",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 129,
+   "ordem": 129,
+   "servico": "S1101",
+   "tipo": "Ferramenta",
+   "codigo": "F015",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 130,
+   "ordem": 130,
+   "servico": "S1101",
+   "tipo": "Ferramenta",
+   "codigo": "F008",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 131,
+   "ordem": 131,
+   "servico": "S1101",
+   "tipo": "Qualificação",
+   "codigo": "Q02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 132,
+   "ordem": 132,
+   "servico": "S1101",
+   "tipo": "EPI",
+   "codigo": "EPI08",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 133,
+   "ordem": 133,
+   "servico": "S1101",
+   "tipo": "EPI",
+   "codigo": "EPI04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 134,
+   "ordem": 134,
+   "servico": "S1101",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 135,
+   "ordem": 135,
+   "servico": "S1102",
+   "tipo": "Ferramenta",
+   "codigo": "F007",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 136,
+   "ordem": 136,
+   "servico": "S1102",
+   "tipo": "Ferramenta",
+   "codigo": "F015",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 137,
+   "ordem": 137,
+   "servico": "S1102",
+   "tipo": "Qualificação",
+   "codigo": "Q02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 138,
+   "ordem": 138,
+   "servico": "S1102",
+   "tipo": "Qualificação",
+   "codigo": "Q03",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 139,
+   "ordem": 139,
+   "servico": "S1102",
+   "tipo": "EPI",
+   "codigo": "EPI08",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 140,
+   "ordem": 140,
+   "servico": "S1102",
+   "tipo": "EPI",
+   "codigo": "EPI09",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 141,
+   "ordem": 141,
+   "servico": "S1102",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 142,
+   "ordem": 142,
+   "servico": "S1102",
+   "tipo": "EPI",
+   "codigo": "EPI06",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 143,
+   "ordem": 143,
+   "servico": "S1201",
+   "tipo": "Ferramenta",
+   "codigo": "F005",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 144,
+   "ordem": 144,
+   "servico": "S1201",
+   "tipo": "Ferramenta",
+   "codigo": "F007",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 145,
+   "ordem": 145,
+   "servico": "S1201",
+   "tipo": "Ferramenta",
+   "codigo": "F008",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 146,
+   "ordem": 146,
+   "servico": "S1201",
+   "tipo": "Ferramenta",
+   "codigo": "F013",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 147,
+   "ordem": 147,
+   "servico": "S1201",
+   "tipo": "Ferramenta",
+   "codigo": "F012",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 148,
+   "ordem": 148,
+   "servico": "S1201",
+   "tipo": "Ferramenta",
+   "codigo": "F016",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 149,
+   "ordem": 149,
+   "servico": "S1201",
+   "tipo": "Qualificação",
+   "codigo": "Q02",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 150,
+   "ordem": 150,
+   "servico": "S1201",
+   "tipo": "Qualificação",
+   "codigo": "Q03",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 151,
+   "ordem": 151,
+   "servico": "S1201",
+   "tipo": "Qualificação",
+   "codigo": "Q04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 152,
+   "ordem": 152,
+   "servico": "S1201",
+   "tipo": "EPI",
+   "codigo": "EPI06",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 153,
+   "ordem": 153,
+   "servico": "S1201",
+   "tipo": "EPI",
+   "codigo": "EPI09",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 154,
+   "ordem": 154,
+   "servico": "S1201",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 155,
+   "ordem": 155,
+   "servico": "S1401",
+   "tipo": "Ferramenta",
+   "codigo": "F012",
+   "quantidade": 2.0,
+   "obs": ""
+  },
+  {
+   "id": 156,
+   "ordem": 156,
+   "servico": "S1401",
+   "tipo": "Ferramenta",
+   "codigo": "F013",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 157,
+   "ordem": 157,
+   "servico": "S1401",
+   "tipo": "Qualificação",
+   "codigo": "Q04",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 158,
+   "ordem": 158,
+   "servico": "S1401",
+   "tipo": "EPI",
+   "codigo": "EPI05",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 159,
+   "ordem": 159,
+   "servico": "S1401",
+   "tipo": "EPI",
+   "codigo": "EPI06",
+   "quantidade": 1.0,
+   "obs": ""
+  },
+  {
+   "id": 160,
+   "ordem": 160,
+   "servico": "S1401",
+   "tipo": "EPI",
+   "codigo": "EPI10",
+   "quantidade": 1.0,
+   "obs": ""
+  }
+ ],
+ "pre_requisitos": [
+  {
+   "id": 1,
+   "ordem": 1,
+   "servico": "S0101",
+   "tipo": "Aprovação",
+   "descricao": "Escopo e requisitos do cliente aprovados",
+   "responsavel": "P01",
+   "prazo": null,
+   "atendido": false,
+   "atendido_em": null,
+   "obs": ""
+  },
+  {
+   "id": 2,
+   "ordem": 2,
+   "servico": "S0102",
+   "tipo": "Documento",
+   "descricao": "Memorial de cálculo revisado",
+   "responsavel": "P01",
+   "prazo": null,
+   "atendido": false,
+   "atendido_em": null,
+   "obs": ""
+  },
+  {
+   "id": 3,
+   "ordem": 3,
+   "servico": "S0201",
+   "tipo": "Aprovação",
+   "descricao": "Projeto executivo liberado para fabricação",
+   "responsavel": "P01",
+   "prazo": null,
+   "atendido": false,
+   "atendido_em": null,
+   "obs": ""
+  },
+  {
+   "id": 4,
+   "ordem": 4,
+   "servico": "S0201",
+   "tipo": "Documento",
+   "descricao": "ART de projeto emitida",
+   "responsavel": "P01",
+   "prazo": null,
+   "atendido": false,
+   "atendido_em": null,
+   "obs": ""
+  },
+  {
+   "id": 5,
+   "ordem": 5,
+   "servico": "S0903",
+   "tipo": "Liberação de área",
+   "descricao": "Área de pintura ventilada liberada",
+   "responsavel": "P10",
+   "prazo": null,
+   "atendido": false,
+   "atendido_em": null,
+   "obs": ""
+  },
+  {
+   "id": 6,
+   "ordem": 6,
+   "servico": "S1001",
+   "tipo": "Documento",
+   "descricao": "Certificado de ensaio de tipo do paraquedas recebido",
+   "responsavel": "P03",
+   "prazo": null,
+   "atendido": false,
+   "atendido_em": null,
+   "obs": ""
+  },
+  {
+   "id": 7,
+   "ordem": 7,
+   "servico": "S1201",
+   "tipo": "Liberação de área",
+   "descricao": "Pesos de teste e área de teste liberados",
+   "responsavel": "P11",
+   "prazo": null,
+   "atendido": false,
+   "atendido_em": null,
+   "obs": ""
+  },
+  {
+   "id": 8,
+   "ordem": 8,
+   "servico": "S1201",
+   "tipo": "Aprovação",
+   "descricao": "Procedimento de teste aprovado (125% estático, 110% dinâmico, queda)",
+   "responsavel": "P01",
+   "prazo": null,
+   "atendido": false,
+   "atendido_em": null,
+   "obs": ""
+  },
+  {
+   "id": 9,
+   "ordem": 9,
+   "servico": "S1401",
+   "tipo": "Documento",
+   "descricao": "Inspeção final e laudo de testes assinados",
+   "responsavel": "P01",
+   "prazo": null,
+   "atendido": false,
+   "atendido_em": null,
+   "obs": ""
+  }
+ ],
+ "apontamentos": [],
+ "linha_base": []
+}

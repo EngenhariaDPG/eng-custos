@@ -1,5 +1,19 @@
 # Histórico de versões
 
+## 1.3.0 — 21/12/2026
+
+O que faltava do **Eng Project** (as funções citadas na versão 2.21 do Eng: cronograma normal, nivelado,
+manual, com restrições e com datas reais).
+
+- **Nivelar recursos** (Gantt e Uso de recursos): atrasa tarefas até a mão de obra de cada função caber nas pessoas
+  cadastradas; o atraso fica numa coluna própria e "Limpar nivelamento" volta ao plano. Tarefas manuais, já começadas
+  ou com "Iniciar em"/"Terminar em" não são movidas; as que não cabem nem sozinhas são avisadas.
+- **Agendamento manual** por tarefa (coluna "Manual" + "Início manual"), com aviso quando contraria as predecessoras;
+  arrastar uma tarefa manual no Gantt muda o início manual.
+- **Datas reais no cronograma**: início real dos serviços fixa o início; término real (todos os serviços concluídos)
+  fixa o fim e tira a tarefa do caminho crítico; o que falta de uma tarefa em andamento é reprogramado a partir de hoje.
+- XML do MS Project leva e traz também tarefa manual, atraso de nivelamento e datas reais.
+
 ## 1.2.0 — 21/12/2026
 
 Integração do **Eng Project** (cronograma estilo MS Project) ao Eng Custos.

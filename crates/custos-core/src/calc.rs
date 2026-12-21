@@ -380,7 +380,8 @@ pub fn calcular(p: &Projeto, hoje: NaiveDate) -> Resultado {
     }
 
     // ---- cronograma ----
-    let mut prog = crate::cronograma::programar(&p.eap, &cal, cfg.data_inicio);
+    let andamento = andamento_da_eap(p, &servicos);
+    let mut prog = crate::cronograma::programar_com(&p.eap, &cal, cfg.data_inicio, &andamento, Some(hoje));
     let codigos_eap: HashSet<&str> = p.eap.iter().map(|e| e.codigo.trim()).filter(|c| !c.is_empty()).collect();
     for (i, it) in p.eap.iter().enumerate() {
         let c = it.codigo.trim();
@@ -642,6 +643,26 @@ pub fn calendario_do_projeto(p: &Projeto) -> Calendario {
 }
 
 /// % concluído de uma linha da EAP a partir dos serviços (ponderado pelo custo; sem custo, pela contagem).
+/// Andamento real de cada linha da EAP a partir dos serviços dela (para o cronograma):
+/// início real = o mais cedo; término real só quando todos os serviços estão concluídos com data.
+pub fn andamento_da_eap(p: &Projeto, servicos: &[CalcServ]) -> Vec<crate::cronograma::Andamento> {
+    p.eap.iter().map(|e| {
+        let codigo = e.codigo.trim();
+        let dela: Vec<&Servico> = p.servicos.iter().filter(|s| {
+            let sub = s.sub.trim();
+            !codigo.is_empty() && (sub == codigo || (!eh_sub(codigo) && etapa_de(sub) == codigo))
+        }).collect();
+        let concluido = |s: &Servico| s.status == "Concluído" || s.pct >= 1.0;
+        let inicio_real = dela.iter().filter_map(|s| s.inicio_real.or(if concluido(s) { s.fim_real } else { None })).min();
+        let fim_real = if !dela.is_empty() && dela.iter().all(|s| concluido(s) && s.fim_real.is_some()) {
+            dela.iter().filter_map(|s| s.fim_real).max()
+        } else {
+            None
+        };
+        crate::cronograma::Andamento { inicio_real, fim_real, pct: concluido_da_linha(p, servicos, codigo) }
+    }).collect()
+}
+
 fn concluido_da_linha(p: &Projeto, calc: &[CalcServ], codigo: &str) -> f64 {
     let (mut peso, mut feito, mut n, mut soma) = (0.0, 0.0, 0.0, 0.0);
     for (s, c) in p.servicos.iter().zip(calc.iter()) {

@@ -122,6 +122,8 @@ export const ajustarTarefa = (codigo, { inicio = null, fim = null, inicioAtual =
   chamar("ajustar_tarefa", { codigo, inicio, fim, inicioAtual });
 export const vincular = (codigos) => chamar("vincular", { codigos });
 export const desvincular = (codigos) => chamar("desvincular", { codigos });
+export const nivelarRecursos = () => chamar("nivelar_recursos");
+export const limparNivelamento = () => chamar("limpar_nivelamento");
 
 // ---- edição ----
 export const salvarRegistro = (tabela, registro, apos = null) =>

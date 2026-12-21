@@ -146,6 +146,33 @@ fn ajustar_tarefa(app: State<App>, codigo: String, inicio: Option<NaiveDate>, fi
     })
 }
 
+/// Nivela os recursos (atrasa tarefas até a mão de obra caber na capacidade das pessoas cadastradas).
+#[tauri::command]
+fn nivelar_recursos(app: State<App>) -> Res<Estado> {
+    alterar(&app, |d| {
+        let r = custos_core::nivelamento::nivelar(&mut d.projeto, chrono::Local::now().date_naive());
+        if r.atrasadas.is_empty() {
+            Err(if r.nao_cabem.is_empty() {
+                "Nada a nivelar: nenhuma função passa da capacidade (ou não há pessoas cadastradas).".into()
+            } else {
+                format!("Nenhuma tarefa precisou ser atrasada. Estas não cabem nem sozinhas na capacidade \
+                         (aumente a duração ou cadastre mais pessoas): {}", r.nao_cabem.join(", "))
+            })
+        } else {
+            Ok(())
+        }
+    })
+}
+
+/// Zera os atrasos de nivelamento.
+#[tauri::command]
+fn limpar_nivelamento(app: State<App>) -> Res<Estado> {
+    alterar(&app, |d| {
+        custos_core::nivelamento::limpar(&mut d.projeto);
+        Ok(())
+    })
+}
+
 /// Vincula as linhas selecionadas em sequência (término-início).
 #[tauri::command]
 fn vincular(app: State<App>, codigos: Vec<String>) -> Res<Estado> {
@@ -223,7 +250,7 @@ pub fn run() {
         .invoke_handler(tauri::generate_handler![
             novo_projeto, abrir_projeto, salvar_como, fechar_projeto, estado_atual, recalcular,
             salvar_registro, excluir_registros, mover_registro, duplicar_registro, salvar_config,
-            salvar_linha_base, limpar_linha_base, ajustar_tarefa, vincular, desvincular,
+            salvar_linha_base, limpar_linha_base, ajustar_tarefa, vincular, desvincular, nivelar_recursos, limpar_nivelamento,
             exportar_xml, importar_xml, desfazer, refazer, recentes, arquivo_inicial
         ])
         .run(tauri::generate_context!())

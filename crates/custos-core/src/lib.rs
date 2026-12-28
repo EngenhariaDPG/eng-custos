@@ -19,6 +19,7 @@ pub mod arquivo;
 pub mod calc;
 pub mod cronograma;
 pub mod mspdi;
+pub mod nivelamento;
 pub mod datas;
 pub mod edicao;
 pub mod execucao;

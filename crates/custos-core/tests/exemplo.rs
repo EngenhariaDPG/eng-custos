@@ -155,3 +155,51 @@ fn arrastar_barra_no_gantt() {
     // uso de recursos: há demanda em alguma semana
     assert!(r3.uso_recursos.iter().any(|u| u.demanda.iter().sum::<f64>() > 0.0));
 }
+
+/// Nivelar recursos diminui as semanas superalocadas e "Limpar" volta ao plano original.
+#[test]
+fn nivelamento_de_recursos() {
+    use custos_core::nivelamento;
+    let mut p = modelos::exemplo_elevador();
+    let antes = calcular(&p, hoje());
+    let super_antes: usize = antes.uso_recursos.iter().map(|u| u.semanas_superalocadas).sum();
+    let res = nivelamento::nivelar(&mut p, hoje());
+    let depois = calcular(&p, hoje());
+    let super_depois: usize = depois.uso_recursos.iter().map(|u| u.semanas_superalocadas).sum();
+    println!("superalocadas {super_antes} -> {super_depois}; atrasadas {:?} ({} d); não cabem {:?}",
+             res.atrasadas, res.dias, res.nao_cabem);
+    println!("prazo {} -> {} d.u.", antes.resumo.prazo_du, depois.resumo.prazo_du);
+    assert!(super_depois <= super_antes);
+    assert!(!res.atrasadas.is_empty());
+    assert!(depois.resumo.prazo_du >= antes.resumo.prazo_du);
+    nivelamento::limpar(&mut p);
+    let de_novo = calcular(&p, hoje());
+    assert_eq!(de_novo.resumo.data_fim, antes.resumo.data_fim);
+}
+
+/// Tarefa manual ignora as predecessoras (e avisa); datas reais mandam no cronograma.
+#[test]
+fn manual_e_datas_reais() {
+    let mut p = modelos::exemplo_elevador();
+    let i = p.eap.iter().position(|e| e.codigo == "E03.02").unwrap();
+    p.eap[i].manual = true;
+    p.eap[i].inicio_manual = NaiveDate::from_ymd_opt(2027, 2, 1);
+    let r = calcular(&p, hoje());
+    assert_eq!(r.eap[i].ini, NaiveDate::from_ymd_opt(2027, 2, 1));
+    assert!(r.eap[i].avisos.iter().any(|a| a.contains("manual")), "{:?}", r.eap[i].avisos);
+
+    // E01.01 concluída mais cedo: termina em 08/01 e deixa de ser crítica
+    let mut p = modelos::exemplo_elevador();
+    let j = p.eap.iter().position(|e| e.codigo == "E01.01").unwrap();
+    for s in p.servicos.iter_mut().filter(|s| s.sub == "E01.01") {
+        s.status = "Concluído".into();
+        s.pct = 1.0;
+        s.inicio_real = NaiveDate::from_ymd_opt(2027, 1, 4);
+        s.fim_real = NaiveDate::from_ymd_opt(2027, 1, 8);
+    }
+    let r = calcular(&p, NaiveDate::from_ymd_opt(2027, 1, 11).unwrap());
+    assert_eq!(r.eap[j].fim, NaiveDate::from_ymd_opt(2027, 1, 8));
+    assert!(!r.eap[j].critico);
+    let k = p.eap.iter().position(|e| e.codigo == "E01.02").unwrap();
+    assert_eq!(r.eap[k].ini, NaiveDate::from_ymd_opt(2027, 1, 11));
+}

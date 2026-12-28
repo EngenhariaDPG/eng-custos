@@ -491,7 +491,7 @@ dependencies = [
 
 [[package]]
 name = "custos-core"
-version = "1.2.0"
+version = "1.3.0"
 dependencies = [
  "chrono",
  "evalexpr",
@@ -728,7 +728,7 @@ checksum = "4ef6b89e5b37196644d8796de5268852ff179b44e96276cf4290264843743bb7"
 
 [[package]]
 name = "eng-custos"
-version = "1.2.0"
+version = "1.3.0"
 dependencies = [
  "chrono",
  "custos-core",

@@ -36,7 +36,7 @@
   }
 
   const vazio = () => ({ id: 0, ordem: 0, codigo: "", descricao: "", predecessoras: "", duracao: 0,
-    restricao: "", restricao_data: null, data_limite: null });
+    restricao: "", restricao_data: null, data_limite: null, manual: false, inicio_manual: null, atraso_nivel: 0 });
 
   const colunas = [
     { campo: "codigo", titulo: "Código", largura: 70 },
@@ -47,6 +47,11 @@
       dica: "Sub-etapas e etapas sem sub-etapas. 0 = marco" },
     { campo: "restricao", titulo: "Restrição", largura: 150, tipo: "lista", opcoes: ["", ...RESTRICOES] },
     { campo: "restricao_data", titulo: "Data da restrição", largura: 92, tipo: "data" },
+    { campo: "manual", titulo: "Manual", largura: 52, tipo: "bool",
+      dica: "Agendamento manual: começa no “Início manual”, sem olhar predecessoras e restrições" },
+    { campo: "inicio_manual", titulo: "Início manual", largura: 92, tipo: "data" },
+    { campo: "atraso_nivel", titulo: "Atraso nivel. (d.u.)", largura: 62, tipo: "inteiro",
+      dica: "Preenchido por “Nivelar recursos” no Gantt; zere para desfazer" },
     { campo: "data_limite", titulo: "Data-limite", largura: 92, tipo: "data", dica: "Prazo; avisa se o término passar" },
     { titulo: "Início", largura: 82, tipo: "data", valor: (l) => l._c.ini },
     { titulo: "Fim", largura: 82, tipo: "data", valor: (l) => l._c.fim },

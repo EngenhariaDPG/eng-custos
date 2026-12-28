@@ -304,8 +304,13 @@ impl Projeto {
         let mut mudou = false;
         if let Some(d) = inicio {
             let d = cal.proximo_util(d);
-            it.restricao = "Não iniciar antes de".into();
-            it.restricao_data = Some(d);
+            if it.manual {
+                // tarefa manual: a data arrastada vira o início manual
+                it.inicio_manual = Some(d);
+            } else {
+                it.restricao = "Não iniciar antes de".into();
+                it.restricao_data = Some(d);
+            }
             mudou = true;
         }
         if let Some(f) = fim {

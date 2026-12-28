@@ -1,0 +1,13 @@
+{
+  "formato": 1,
+  "publicado_em": "2026-12-28",
+  "programas": {
+    "eng-custos": {
+      "versao": "1.3.0",
+      "arquivo": "EngCustos-setup.exe",
+      "sha256": "6664b87996b762dc19818c9661e4581f529299a129ea7632783508c7ce1b2ce3",
+      "tamanho": 3283651,
+      "url": "https://raw.githubusercontent.com/EngenhariaDPG/eng-custos/instaladores/EngCustos-setup.exe"
+    }
+  }
+}

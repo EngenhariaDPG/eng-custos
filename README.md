@@ -13,8 +13,14 @@ Cada projeto é **um arquivo `.engcusto`** (SQLite). Para comparar dois projetos
 
 ## Download
 
-**Versão 1.3.0** — [instalador para Windows](https://github.com/EngenhariaDPG/eng-custos/releases/tag/v1.3.0)
-(`Eng Custos 1.3.0 instalador Windows.exe`, ~3 MB, instala só para o usuário, sem precisar de administrador).
+**Versão 1.3.0** — [instalador para Windows](https://raw.githubusercontent.com/EngenhariaDPG/eng-custos/instaladores/EngCustos-setup.exe)
+(`EngCustos-setup.exe`, ~3 MB, instala só para o usuário, sem precisar de administrador). Também na
+[página de Releases](https://github.com/EngenhariaDPG/eng-custos/releases/latest) e no **Eng Launcher**, que avisa
+das versões novas sozinho.
+
+Publicar uma versão nova: gerar o instalador (abaixo) e rodar
+`scripts/publicar-instalador.sh "target/x86_64-pc-windows-gnu/release/bundle/nsis/Eng Custos_<versão>_x64-setup.exe"`.
+O ramo `instaladores` recebe o instalador e o `versoes.json`; em até 30 minutos o Eng Launcher mostra "Atualizar".
 
 > O instalador ainda não é assinado digitalmente: o Windows mostra "O Windows protegeu o computador".
 > Clique em **Mais informações → Executar assim mesmo**. Requer o WebView2 (já vem no Windows 10/11 atualizado).
